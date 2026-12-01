@@ -1,0 +1,281 @@
+A random share of Vitality, part of every champion's protection: some even without armour.	活力会随机提供一部分防护，没穿护甲时也有效。
+A wounded part of the body is less well protected (below 0).	受伤部位的防护会降低，因此显示为负值。
+Actions that cannot hit: War Cry, Calm, Brandish, Blow Horn, Confuse, shields and the like. Not part of Attacks.	战吼、安抚、挥舞、吹号角、迷惑和护盾等不会命中目标的动作，不计入攻击次数。
+Against blows, missiles, fire and walls: the lines below make up the champion's protection on the parts of the body hit, and each gets its share. Protection takes off at most 77% of a hit.	统计受到近战、投射物、火焰伤害或撞墙时，受击部位的防护由哪些因素提供。防护最多抵消一次命中的 77%。
+Against psychic attacks.	抵御精神攻击。
+All hit points lost, whatever took them: monster attacks, their missiles and spells, friendly fire, poison and poison clouds, traps, pits, walls run into, closing doors, starvation, exhaustion and harmful potions. Survival lists each cause.	统计所有损失的生命，包括怪物攻击、投射物和法术、误伤、中毒、毒雾、陷阱、跌落、撞墙、门夹、饥饿、力竭和有害药剂。各项原因可在生存页查看。
+All the doses of poison a champion took in the run (or on the level): each new dose counts once.	本局或本层中新中的毒，每剂计一次。
+All the parts of the body wounded that were whole before, added up over the run (or the level).	累计本局或本层新受伤的部位。已经受伤的部位再次受伤不重复计入。
+Another champion's portrait dropped on the champion, who went to the place it came from. The other side of a swap: for the party the same count as Swapped places. Not part of Formation changes.	另一名勇士的头像拖到这名勇士身上时，这名勇士被换到对方原位。它是换位的另一方，在队伍统计里与换位次数相同，不另计入队形变更。
+Anti-fire against fire, anti-magic against magic, counted from a champion with none: each point takes 1/128 of the roll off, even while a low resistance still leaves more than the roll. Always 0 in games recorded with CSBwin 9.8 to 12.5 or before 9.6: they ignored resistance, as on the Atari.	以无抗性的勇士为基准，抗火抵抗火焰，抗魔抵抗魔法，每点减少原伤害掷值的 1/128。抗性很低时，最终伤害仍可能高于原掷值。CSBwin 9.8 至 12.5 或 9.6 以前的录像忽略抗性，该值一直为 0。
+Armour worn on the parts of the body hit.	受击部位所穿的护甲提供的防护。
+Attacks that did damage.	造成伤害的攻击次数。
+Best: the highest rank now in this class. Champions who share it are all named.	显示该项熟练度的当前最高等级。并列的勇士都会列出。
+Blows of monsters at this champion, whatever came of them. A theft and a monster's missile or spell are not among them.	怪物对这名勇士发动的近身攻击，无论结果如何。偷窃、投射物和法术不计入。
+Broken by a spell, a fireball or the like.	被火球等法术摧毁的门。
+Broken by a thrown item or a shot.	被投掷物或射击摧毁的门。
+Broken with a blow.	被近战攻击打坏的门。
+Casts of a real spell that failed: the champion needed more practice, or cast a potion with no empty flask in hand.	配方有效但施法失败，包括施法者熟练度不足，或配药时手里没有空药瓶。
+Casts of the spell, the wasted ones included.	该法术的施展次数，包含浪费的施法。
+Casts that bought nothing. On a spell's line they failed: the champion needed more practice. On a (no spell) line the runes formed no spell. The Wasted casts of All spells is Wasted under Spells cast in Numbers.	未产生效果的施法。有效配方一行统计失败，无效配方一行统计符文未组成法术。总计对应施法次数下的浪费项。
+Casts that bought nothing: failed or meaningless. The Wasted casts of All spells in the Spells table.	失败的施法与无效的符文组合，合计对应法术表中「全部法术」的浪费次数。
+Casts that worked.	成功生效的施法次数。
+Casts whose runes form no spell: the champion mumbles a meaningless spell.	符文没有组成有效法术的施法次数。
+Champion portraits in mirrors seen face to face; each mirror once.	面对面看到的勇士镜像，每面镜子只计一次。
+Click a header to sort the records within each group; a click on Record puts them back in their order.	点击表头可对组内纪录排序，点击「纪录」可恢复原顺序。
+Climbs down a rope into a pit, unhurt. Not part of Pit falls.	借绳索安全下到坑底的次数，不计入跌落次数。
+Climbs down a rope that ended on a square with monsters: the whole group dies at once. The monsters are on the Monsters tab.	沿绳索下到有怪物的格子会立即消灭整组怪物。详情见怪物页。
+Closed doors a Zo spell opened; the door stays whole. Not part of Doors bashed open.	用 Zo 法术打开的门保持完好，不计入破门次数。
+Clouds nobody is known to have made, traps, other monsters.	来源不明的云雾、陷阱和其他怪物。
+Damage ÷ Hits, as Damage per hit on the Combat page. The spells a weapon or staff casts (FIREBALL, INVOKE...) are in it: a fireball that hurts a whole group is one hit with all of its damage, so they raise it. Open the weapon for each option's own.	总伤害除以命中次数，包含武器或法杖释放的法术。火球伤到一整组也只算一次命中，并计入全部伤害。展开武器可查看各动作的平均值。
+Damage of blows and missiles ÷ Hits. Spells are not in it.	近战与投射物的总伤害除以命中次数，法术不计入。
+Damage of the spells entered as runes. The spells of staffs, wands and weapons count with their item in the Weapons table, so Spells from items has mana but no damage. With the Damage of the Weapons table it adds up to Damage dealt.	这里统计通过输入符文施展的法术伤害。杖和武器施放的法术伤害记在武器表里，因此道具法术在本表只有耗蓝。两表的伤害合计即对敌总伤害。
+Damage the defences took off every hit, monster or not, counted from what the champion would have taken with no defence at all: with no protection a hit does about twice its roll, and with no resistance a fire or magic hit a third more. The lines below add up to it, but for rounding.	以完全没有防御时会受到的伤害为基准，计算每次受击少掉了多少伤害。无防护时伤害约为掷值的两倍，无抗性时火焰或魔法伤害多约三分之一。分项之和可能因取整略有出入。
+Door buttons pressed while the door was closed.	门关闭时按下按钮的次数。
+Door buttons pressed while the door was open.	门打开时按下按钮的次数。
+Doors the champion broke: the lines below add up to it.	这名勇士摧毁的门，按下列方式分别统计。
+Drinks, the fountain included.	饮用次数，包含从喷泉饮水。
+Each pit of a chain counts. Climbing down a rope is a Pit climb.	连续跌落时每个坑单独计数。使用绳索下坑计为攀降。
+Each teleporter of a chain counts.	连续传送经过的每个传送点单独计数。
+Each time the party came onto a level, by stairs, a teleporter, a pit or any other way. The level the party started on is no arrival.	通过楼梯、传送点、落坑等方式来到某层的次数。开局所在层不计一次抵达。
+Each time the party went up or down stairs, by a step or a turn on the stairs. Counted on the level it left.	在楼梯上迈步或转身而发生换层的次数，记在离开的楼层。
+Every cast: successful, failed and meaningless. Spells from staffs and wands are not among them.	所有施法次数，包含成功、失败和无效组合。通过杖类道具释放的法术不计入。
+Every monster killed, whatever the cause. The lines below add up to it.	所有死亡的怪物，按下方各种原因分别统计。
+Experience as the game added it: with the level's multiplier, the bonus in combat and the dungeon's own rules.	游戏实际增加的经验，已计入楼层倍率、战斗加成及地牢规则。
+Falls down a pit that ended on a square with monsters: the whole group dies at once. The monsters are on the Monsters tab.	跌落到有怪物的格子会立即消灭整组怪物。详情见怪物页。
+Food that did not fit because the champion was full. Not part of Food gained.	吃饱后无法再增加的食物量，不计入食物补充量。
+Food that went into the champion, in the game's own units: a full stomach holds 2,048.	勇士实际补充的食物量，采用游戏单位，饱食上限为 2,048。
+Game ticks the party slept. Part of Time.	队伍睡眠经过的游戏刻数，计入总用时。
+Game ticks the party spent, on the level it was on, sleep included.	队伍在所在楼层经过的游戏刻数，包含睡眠时间。
+HP healed by potions this champion brewed, whoever drank them.	这名勇士调制的药剂恢复的生命总量，任何人的饮用量都计入。
+Hit points the HEAL action of an item gave, for the mana it took.	使用道具的治疗动作消耗法力所恢复的生命。
+Hit points won back. The lines below add up to it.	恢复的生命点数，按下列来源分别统计。
+Hits ÷ Attacks.	命中次数除以攻击次数。
+Items a wall took: keys in locks, coins and gems in slots.	投入墙面机关并被收走的物品，例如钥匙、硬币或宝石。
+Items eaten.	吃掉的食物件数。
+Items taken from the dungeon into the hand, each only the first time.	从地牢捡起的物品，每件只计首次拾取。
+Kills by the champions. Monsters killed by doors, falls, telefrags and landings are on the Monsters tab.	由勇士直接击杀的怪物。门夹、跌落、传送压杀及落地压杀可在怪物页查看。
+Mana regeneration would have given had the champion's mana not been full: all of it at or above the maximum, the part over the maximum when nearly full. Spend mana before it fills up to use it. Full mana also spends no stamina on regenerating. Not part of Mana generated.	因法力已满或接近上限而溢出的自然回复量。法力已满时不会因此消耗体力，溢出量不计入实际回复。
+Mana that bought nothing: runes of spells that failed or formed no spell, and runes cleared. The Wasted mana of All spells in the Spells table. On one level the two can differ: here runes count where they were entered, the table counts a spell where it was cast.	施法失败、符文组合无效或清除符文浪费的法力。按楼层查看时，这里按输入符文的位置计入，法术表则按实际施法位置计入。
+Mirrors clicked to look at the champion; each mirror once.	点击查看过勇士的镜子，每面只计一次。
+Monsters a closing door crushed.	被关闭的门夹死的怪物。
+Monsters killed by one blow, one explosion or one tick of a cloud.	一次攻击、一次爆炸或一刻云雾伤害所击杀的怪物。
+Monsters killed by their own fall into a pit.	自行跌进坑里死亡的怪物。
+Moves that ran into a wall, a closed door or a solid false wall.	走动时撞到石墙、关着的门或未打开的暗墙的次数。
+Moves that were stopped by a monster on the next square.	因相邻格子有怪物而未能走过去的次数。
+Moves the party made to another square, stairs included. Falls and teleports are no steps.	队伍走到其他格子的次数，包含上下楼梯。跌落和传送不计步数。
+On successful casts ÷ (On successful casts + Wasted): the part of the mana that bought a spell that worked, of all the mana whose runes came to an end. Not cast yet is left out: those runes may still work. Not one of the lines that add up to Mana spent. It can differ from the casts' Success rate both ways: a failed cast at a high power wastes more mana than a weak one; cleared runes waste mana but are no cast; a potion spell cast with no empty flask fails but keeps its runes for the next try, a wasted cast but no wasted mana; and staffs, wands and the shield and heal actions are successful mana but no casts. The MANA Rate of All spells in the Spells table. On one level the two can differ: here runes count where they were entered, the table counts a spell where it was cast.	成功生效所用法力占已结算法力的比例，未施放的符文暂不计入。高强度施法失败会浪费更多法力，清除符文浪费法力但不算施法，缺空药瓶的失败会保留符文。杖类道具、护盾和治疗动作可计有效法力但不算符文施法。按楼层查看时，本表按输入符文的楼层计入，法术表按施放楼层计入。
+Parts of the body wounded that were whole before; a part wounded again does not count.	本来完好的部位新受伤才计入。同一部位已受伤时不重复计数。
+Pits fallen through one after the other.	一次连续跌落穿过的坑数。
+Potions another champion brewed.	其他勇士调制的药剂。
+Potions drunk: the potions are part of Drunk. A Water Flask or a waterskin is water and no potion.	已喝掉的药剂，也计入饮用次数。水瓶和水袋里的水不算药剂。
+Potions no champion brewed: found in the dungeon, or brewed before the statistics began.	在地牢找到的药剂，或统计开始前已调制的药剂。
+Potions the champion brewed and drank.	这名勇士自己调制并饮用的药剂。
+Potions this champion made: each spell that filled an empty flask, counted on the level of the cast.	这名勇士调制的药剂。每次施法填满一个空瓶计一次，记在施法楼层。
+Runes entered and never cast: cleared, replaced by a new incantation, or lost when the caster died. The game gives no mana back. A line of its own in the Spells table.	输入后未能施放的符文，包括主动清除、被新咒语替换或施法者死亡导致的丢失。法力不会退回，在法术表单独列出。
+Runes entered and waiting in an incantation, on the level they were entered on.	已经输入但尚未施放的符文，记在输入楼层。
+Runes of spells that worked, staffs and wands, the shield and heal actions.	成功法术的符文，以及杖类道具、护盾和治疗动作所用的法力。
+Runes of spells the champion needed more practice for.	因熟练度不足而失败的法术所用的符文。
+Runes that form no spell: the champion mumbles a meaningless spell.	未组成有效法术的符文。
+Runs of stair changes that never left the stairs: any step off them ends one, and the next stair change begins a new one. So one stair dance can hold several of these, or none.	全程没有离开楼梯的连续换层。走下楼梯就会结束，下次换层从头计数。
+Scrolls read, each the first time it is opened.	读过的卷轴，每张只计首次打开。
+Sleep halves protection (below 0).	睡眠时防护减半，因此显示为负值。
+Spent as each rune is entered, on the level it is entered on, whatever becomes of the spell; staffs, wands and the shield and heal actions as they are used. The lines below add up to it, Success rate aside.	符文一经输入即扣除法力，记在输入楼层。杖类道具及护盾、治疗动作按使用时扣除。成功率之外的各分项合计为总消耗。
+Squares explored ÷ all the squares that are not wall, a false wall included, explored as in Tiles explored. For the whole run the levels not visited yet count too. Squares no party can get to count as well, so even a run that sees everything stays a little under 100%.	已探索格子占所有可计入格子的比例，暗墙按格子探索规则计入。全程统计也包含没去过的楼层和无法到达的格子，所以全部走遍也可能略低于 100%。
+Successful ÷ All: the part of the casts that worked. A rate cannot be shared out: sorted by it, the Who bar splits All, and its hovertext has each champion's rate.	成功次数除以总次数。按此列排序时，占比条显示施法总量的分布，悬停可看各勇士的成功率。
+Successful ÷ All: the part of the mana that bought a spell that worked. It can differ from the casts' Rate both ways: a failed cast at a high power wastes more mana than a weak one, and a potion spell cast with no empty flask fails but keeps its runes for the next try (a wasted cast, no wasted mana). The Runes cleared line has no rate: it is no cast. The MANA Rate of All spells is Success rate under Mana spent in Numbers. A rate cannot be shared out: sorted by it, the Who bar splits All, and its hovertext has each champion's rate.	有效法力除以总耗蓝。高强度法术失败会浪费更多法力，缺空瓶配药失败则会保留符文。清除符文不算施法，因此没有成功率。按此列排序时，占比条显示总耗蓝的分布，悬停可查看各勇士的有效比例。
+Successful ÷ Spells cast: the part of the casts that worked. The CASTS Rate of All spells in the Spells table.	成功次数除以总施法次数，对应法术表「全部法术」的施法成功率。
+Teleporters passed one after the other without the party taking a step.	队伍未走一步就连续经过的传送点数。
+Teleports that ended on a square with monsters: the whole group dies at once. The monsters are on the Monsters tab.	传送到有怪物的格子会立即消灭整组怪物。详情见怪物页。
+The blow landed, but resistance, shield spells, protection or wisdom left no damage.	攻击命中，但抗性、护盾法术、防护或智慧抵消了全部伤害。
+The casts that worked.	成功生效的施法。
+The champion was quick enough to get out of the way. Never while the party sleeps.	勇士速度足够快，躲开了攻击。睡眠时无法闪避。
+The champion's Luck turned the blow aside. Never while the party sleeps.	勇士凭幸运避开了攻击。睡眠时不会触发。
+The champion's last action: some raise protection for a moment, others lower it (below 0).	勇士上一次动作带来的临时防护变化。降低防护时显示为负值。
+The champion's own shield, from a Ya potion.	勇士喝下 Ya 药剂后得到的个人护盾。
+The champion's portrait dropped on an empty place. Part of Formation changes.	将勇士头像拖到空位的次数，计入队形变更。
+The champion's portrait dropped on another champion: the two traded places. Part of Formation changes.	将勇士头像拖到另一名勇士上使两人换位的次数，计入队形变更。
+The champion's portrait picked up and dropped where it was: nothing changed. Not part of Formation changes.	拾起头像后又放回原位的次数，不计入队形变更。
+The different chests opened; each counts once.	开过的宝箱，每个只计一次。
+The different squares the party stood on; each counts once.	队伍踏过的不同格子，每格只计一次。
+The fewest hit points left after taking damage and living.	受伤后仍然存活时的最低剩余生命。
+The mana of the casts that worked.	成功施法所用的法力。
+The mana of the runes of one spell that worked.	一次成功施法的符文总耗蓝。
+The mana of the runes, the wasted casts' included. For the whole run, the MANA All of All spells is Mana spent without Not cast yet.	符文耗蓝总量，包含浪费的施法。按全程看，法术表的耗蓝总量等于总消耗扣除尚未施放的符文。
+The mana of the wasted casts, and on the Runes cleared line the mana of runes never cast. The Wasted mana of All spells is Mana wasted in Numbers.	浪费的施法耗蓝。清除符文一行统计从未施放的符文耗蓝，总计对应统计项中的浪费法力。
+The monster's attack was too weak to get past the champion's skill at parrying.	怪物攻击过弱，未能突破勇士的招架。
+The most HP a champion's poison could take at one poison tick (every 36 ticks), all doses added up.	所有毒剂叠加时，一次中毒结算可造成的最高生命损失。每 36 刻结算一次。
+The most damage a blow at close range, with a weapon or an empty hand, did to one monster.	一次武器近战或徒手攻击对单只怪物造成的最高伤害。
+The most damage a blow, a thrown item or a shot did to one monster.	一次近战攻击、投掷或射击对单只怪物造成的最高伤害。
+The most damage a thrown item or a shot did to one monster.	一次投掷或射击对单只怪物造成的最高伤害。
+The most damage one monster attack did, after armour.	扣除护甲防护后，怪物一次攻击造成的最高伤害。
+The most damage one monster spell or missile did.	怪物单次法术或投射物造成的最高伤害。
+The most damage one monster took from one spell.	单次法术对单只怪物造成的最高伤害。
+The most damage one spell did to a whole group.	单次法术对整组怪物造成的最高总伤害。
+The most dance moves in one stair dance that never left the stairs.	从未离开楼梯的单次往返里，最多换层次数。
+The most dance moves in one stair dance; a step to a square next to the stairs and back keeps it going.	单次楼梯往返最多换层的次数。走到相邻格后立即返回也算连续。
+The most doses of poison working on a champion at the same time.	一名勇士身上同时生效的最多毒剂数。
+The most experience one action, spell or monster attack gave in one skill.	一次动作、施法或遭受怪物攻击，在单项技能上获得的最高经验。
+The most hit points one potion, one heal action or one tick of regeneration gave.	一次药剂、治疗动作或自然回复结算恢复的最多生命。
+The most kills in a row with no damage taken in between.	连续击杀且期间未受伤的最长次数。
+The most new doses of poison taken within one stretch of being poisoned.	一次连续中毒期间累计新中的最多毒剂数。
+The most parts of the body one blow, missile or explosion newly wounded.	一次攻击、投射物或爆炸带来的最多新受伤部位数。
+The most poison working on a champion at one time, all doses added up; it is the number of poison ticks still to come.	勇士身上尚未结算的中毒刻数总和的最高纪录，按所有毒剂累加。
+The most weight carried, and the share of what the champion could carry.	最高实际负重，以及它占勇士负重上限的比例。
+The most wounded parts of the body of one champion at the same time.	一名勇士同时受伤的最多部位数。
+The party came down a pit onto their square: the whole group dies at once.	队伍跌到怪物所在格时会立即消灭整组怪物。
+The party shield spell.	队伍护盾法术提供的防护。
+The party was teleported onto their square: the whole group dies at once.	队伍传送到怪物所在格时会立即消灭整组怪物。
+The party's Fire shield against fire, its Spellshield against magic.	队伍的火焰护盾抵挡火焰，法术护盾抵挡魔法。
+The squares the map shows as explored that are not solid wall. A false wall that is always passable counts once the party finds it out: walks through it or clicks it and hits no wall. One a switch opens and closes counts once seen open; seen only closed it is a wall, as stone.	地图上标为已探索且并非实墙的格子。可直接穿过的假墙要在走过或点破后计入，机关控制的暗墙要看到打开才计入。
+The stair changes in the stair dances after the first, which only brought the party onto the stairs.	反复走楼梯时，第一次换层只算开始，之后的换层才计入。
+The turns on the stairs in the strict stair dances, after the stair change that brought the party onto them.	首次抵达楼梯后，在全程不离开楼梯的往返中于楼梯上转身的次数。
+The wall texts the map knows as read.	地图标记为已读的墙上文字。
+Ticks of the longest sleep without waking.	最久一次连续睡眠经过的游戏刻数。
+Ticks of the longest time a champion stayed poisoned without a break, with the poison damage taken in it. Death or a cure ends it.	勇士持续中毒的最长刻数及期间受到的毒伤。死亡或解毒会结束计时。
+Times a saved game of this run was loaded again, after a wipe or to try something once more.	本局读档重来的次数，包括团灭后读档和主动重试。
+Times every champion was dead at once and the game was over.	全体勇士同时阵亡并结束游戏的次数。
+Times poisoned: each new dose of poison counts once, not each tick of it.	每次新中一剂毒才计一次，后续持续结算不重复计数。
+Times the player moved the champion to another place in the party's formation, by dragging their portrait. Swapped aside is apart; turning the party, recruiting and resurrection are none.	拖动这名勇士头像改变站位的次数。被换到旁边单独统计，转方向、招募和复活不计入。
+Times this champion was brought back from the dead.	这名勇士被复活的次数。
+Turns left or right on a square. A turn on stairs takes the stairs, so it is a Step.	在格子里左转或右转的次数。在楼梯上转身会换层，因此记为移动。
+Two stair changes or more one after the other, with no step away from the stairs between them; fights and spells in between are part of the dance. A step to a square next to the stairs and back keeps it going. Counted on the level it began on.	连续换层两次以上，期间在楼梯上作战和施法仍算连续，离开到相邻格马上回来也算。记在开始的楼层。
+Water that did not fit because the champion was full. Not part of Water gained.	饮水已满时溢出的水量，不计入实际补水量。
+Water that went into the champion, in the game's own units: a champion holds 2,048, a drink from a fountain gives 1,600.	勇士实际补充的水量，采用游戏单位。水量上限为 2,048，喷泉每次补水 1,600。
+The part of the champion's mana spent on attack spells that worked: Fireball, Lightning, Poison bolt, Poison cloud, Weaken nonmaterial and Zokathra.	该勇士用于成功施放攻击法术的法力占比。包括火球术、闪电术、毒弹、毒云、削弱灵体和佐卡斯拉。
+The part of the champion's mana spent on brewing potions that worked: Health, Stamina, Mana, Strength, Dexterity, Wisdom, Vitality, Cure poison, Shield and Poison potions.	该勇士用于成功调制药剂的法力占比。包括生命、体力、法力、力量、敏捷、智慧、活力、解毒、护盾和毒药。
+The part of the champion's mana spent on Torch, Light and Darkness that worked.	该勇士用于成功施放魔法火炬、光明术和黑暗术的法力占比。
+The part of the champion's mana spent on Shield party and Fire shield that worked, and on the shield action of staffs and wands.	该勇士用于成功施放队伍护盾和火焰护盾，以及使用法杖或魔杖护盾动作的法力占比。
+The part of the champion's mana spent on everything else that worked: Open door, Footprints, See-through-walls, Invisibility, the spells of staffs and wands, the heal action, and any spell not named here.	该勇士用于其他成功效果的法力占比。包括开门、足迹、透视墙壁、隐身、法杖或魔杖的法术、治疗动作，以及未单列的其他法术。
+The part of the champion's mana that bought nothing, the Mana wasted on the Magic tab: runes of spells that failed or formed no spell, and runes cleared.	该勇士未产生效果的法力占比，对应魔法页的「浪费法力」。包括施法失败、符文组合无效和手动清除符文。
+The champion's Damage dealt ÷ the party's: their part of all the damage the champions did to monsters.	该勇士对怪物造成的伤害占全队总伤害的比例。
+The champion's Kills ÷ the party's. Monsters killed by doors, falls, telefrags and landings are no champion's kills and are left out.	该勇士击杀数占全队击杀数的比例。门、坠落、传送重叠和落地砸死的怪物不计入个人击杀。
+The champion's Hits taken ÷ the party's: their part of the monster attacks that did damage. It shows who stood in front.	怪物攻击造成伤害的次数中，该勇士挨打的次数占比。可以看出谁承担了前排压力。
+The champion's Mana spent ÷ the party's.	该勇士消耗的法力占全队消耗量的比例。
+The champion's Potions brewed ÷ the party's.	该勇士调制的药剂占全队调制数量的比例。
+The champion's Experience gained ÷ the party's.	该勇士获得的经验占全队所得经验的比例。
+Squares explored ÷ all the squares of the dungeon that are not wall, a false wall included. A false wall that is always passable counts once the party finds it out: walks through it or clicks it and hits no wall. One a switch opens and closes counts once seen open; seen only closed it is a wall, as stone. Squares no party can get to count too, so even a run that sees everything stays a little under 100%.	已探索格数除以地牢内所有非墙壁格数。始终可以穿过的假墙在队伍穿过或点击确认后计入。由机关控制的假墙在见到开启后计入。总数包含无法抵达的格子，因此即使探索了所有可达区域，进度仍可能略低于 100%。
+Items picked up ÷ all the items: the ones picked up plus the ones still lying on floors, in alcoves and in chests. An item a monster drops joins them. A champion's gear in a mirror is not among them, nor what a monster still carries.	已拾取物品占全部物品的比例。总数包含已拾取的物品、地面或壁龛里的物品、宝箱物品和怪物掉落物。镜中勇士的初始装备和怪物仍携带的物品不计入。
+Monsters killed ÷ all the monsters: the ones killed, by any cause, plus the ones still alive. A monster a generator spawns joins them.	已死亡怪物占全部怪物的比例。计入所有死因、存活的怪物和生成器新生成的怪物。
+Doors opened ÷ all the doors. A door counts as opened once the party has seen it open or broken, or while it stands open.	已打开的门占全部门的比例。当前开启的门，以及队伍见过开启或破坏的门，都计入已打开。
+Switches used ÷ all the switches: the buttons, levers, locks, slots and the like on walls that do something. A switch counts as used once the party has worked it.	已操作机关占全部墙面机关的比例。计入具有作用的按钮、拉杆、锁孔和插槽等。队伍成功操作后即计入。
+All the champions together; for a record, the best of them.	汇总全队勇士的数据。纪录项取最高成绩。
+All the champions together.	全队勇士的合计。
+When the champion died; empty in a game saved before the statistics kept it.	勇士阵亡的时间。早期存档未记录此项时留空。
+Times the item was drunk; the fountain counts as a drink.	饮用次数。在泉水处饮水也计入。
+Included in Picked up: the ones taken out of a chest.	从宝箱取出的物品，也计入拾取数量。
+Every kill, whatever the cause.	计入所有死因。
+Sorts by the rank reached.	按达到的等级排序。
+What gave the experience that made the rank: an action, a spell, or a monster attacking the champion (Parry).	促成这次升阶的经验来源，如动作、法术或遭受怪物攻击时获得的招架经验。
+When the rank came: newest first.	升阶时间。最近一次排在最前。
+The poison still to tick, all doses added up. A dose of strength v hurts max(1, v / 64) HP every 36 ticks and gets weaker by 1 each time; a Cure Poison removes every dose.	仍在生效的中毒强度总和。每剂强度为 v 的毒每 36 刻扣除 max(1, v / 64) 点生命，之后强度减少 1。解毒药剂可清除所有中毒效果。
+The weapon's own strength in a blow. Blank for what shoots: see its hovertext.	武器本身的近战威力。用于发射投射物的武器留空，具体属性可悬停查看。
+Kinetic energy: how far and how hard it flies when thrown, or what a bow or sling adds to a shot.	动能决定投掷物的飞行距离和威力。弓或投石索会为发射的投射物提供额外动能。
+The armor's strength. Its sharp resistance is in its hovertext.	护甲的防御强度。对锐器的抗性可悬停查看。
+No profile for this level.	本层暂无统计分析。
+No champion in the party when the page was written.	导出时队伍中没有勇士。
+No spells cast.	尚未施放法术。
+No items picked up or used in walls.	尚未拾取物品或使用物品操作墙面机关。
+No monsters killed.	尚未击杀怪物。
+No new rank yet.	尚未升阶。
+Nobody died.	没有勇士阵亡。
+Nothing eaten or drunk.	尚未进食或饮水。
+None.	无。
+All sources	所有来源
+All items	全部物品
+All monsters	全部怪物
+Damage reduced by source	按来源统计减免伤害
+Damage taken by source	按来源统计所受伤害
+Click a line to fold it	点击该行可折叠
+The champions as they were when the page was written.	勇士在导出时的状态。
+Each cell: what the party found on that level, of all the level holds. Under half in orange. Click a level to pick it.	每格显示队伍在该层的发现比例。低于一半时标为橙色。点击楼层可切换。
+Carrying & moving	负重与移动
+Magic & healing	魔法与治疗
+Poison & wounds	中毒与受伤
+Dealt	造成
+Exp	经验
+Monster attack	怪物攻击
+Reduced	减免
+Taken	承受
+Walls	墙壁
+Backpack	背包
+Pouch	腰包
+Quiver	箭袋
+hand	手部
+Neck	颈部
+never died	从未阵亡
+none yet	暂无
+one row from each topic	各分类的代表数据
+onto monsters	命中怪物
+the best of the run	本次冒险的最高纪录
+hover a value for when	悬停数值可查看时间
+no rank	未入门
+empty	空
+contents	内容物
+On the cursor	光标所持
+Kinetic energy	动能
+sharp resistance	锐器抗性
+shoot damage	射击伤害
+Armor	护甲
+The whole dungeon: the levels not visited yet count too.	统计整个地牢，包含尚未到访的楼层。
+This level only.	仅统计本层。
+The Fighter experience the champion gained on this level, as on the Experience tab.	该勇士在本层获得的战士经验。详见「经验」页。
+The Ninja experience the champion gained on this level, as on the Experience tab.	该勇士在本层获得的忍者经验。详见「经验」页。
+The Priest experience the champion gained on this level, as on the Experience tab.	该勇士在本层获得的祭司经验。详见「经验」页。
+The Wizard experience the champion gained on this level, as on the Experience tab.	该勇士在本层获得的法师经验。详见「经验」页。
+The champion's Fighter rank now, as on the Experience tab: the rank they joined with, raised by each rank gained since.	该勇士当前的战士等级，包含入队时的等级与之后的提升。详见「经验」页。
+The champion's Ninja rank now, as on the Experience tab: the rank they joined with, raised by each rank gained since.	该勇士当前的忍者等级，包含入队时的等级与之后的提升。详见「经验」页。
+The champion's Priest rank now, as on the Experience tab: the rank they joined with, raised by each rank gained since.	该勇士当前的祭司等级，包含入队时的等级与之后的提升。详见「经验」页。
+The champion's Wizard rank now, as on the Experience tab: the rank they joined with, raised by each rank gained since.	该勇士当前的法师等级，包含入队时的等级与之后的提升。详见「经验」页。
+MAGICAL BOX (BLUE)	蓝色魔盒
+MAGICAL BOX (GREEN)	绿色魔盒
+ON YA POTION	体力药剂
+Scorpion	巨蝎
+Slime Devil	黏液魔
+Giggler	窃笑怪
+Flying Eye	飞眼怪
+Pain Rat	巨鼠
+Ruster	锈蚀怪
+Screamer	尖叫树
+Rock Pile	石堆怪
+Rive	裂魂
+Stone Golem	石魔像
+Mummy	木乃伊
+Black Flame	黑焰
+Skeleton	骷髅
+Couatl	羽蛇
+Vexirk	维克希尔法师
+Worm	巨蠕虫
+Trolin	托林怪
+Wasp	巨黄蜂
+Deth Knight	死亡骑士
+Zytaz	泽塔兹
+Water Elemental	水元素
+Oitu	奥伊图
+Demon	恶魔
+Lord Chaos	混沌领主
+Dragon	巨龙
+Lord Order	秩序领主
+Grey Lord	灰袍领主
+Food +%d	食物 +%d
+Water +%d	饮水 +%d
+Water +%d per gulp	每口饮水 +%d
+Water +%d/gulp	饮水 +%d／口
+Holds %d item	装有 %d 件物品
+Holds %d items	装有 %d 件物品
+ with contents	（含内容物）
+ charge	 次充能
+ charges	 次充能
+ gulp left	 口剩余
+ gulps left	 口剩余
+burnt out	已燃尽
+no charges	充能耗尽
+%d%% of the way to the next rank	升阶进度 %d%%
+Show %s on its own	单独查看%s
+Click: go to tick %s in the replay and pause there	点击跳到录像第 %s 刻并暂停
+ experience gained	 经验
+ xp	 经验
+ mana	 点法力
+ of 	／
+ by champions	 次由勇士击杀
+kinetic energy	动能

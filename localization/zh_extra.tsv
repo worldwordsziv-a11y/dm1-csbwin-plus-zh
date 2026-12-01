@@ -1,0 +1,220 @@
+Reset	重新开始
+Translation...	语言
+Original texts	原文
+English	英语
+French	法语
+Simplified Chinese	简体中文
+1 (default)	1（默认）
+Party %d,%d,%d	队伍坐标 %d,%d,%d
+Character info	角色信息
+Hidden skills	隐藏技能
+Luck %d	幸运 %d
+Defense:	防御
+ready hand	副手
+action hand	主手
+head	头部
+body	躯干
+legs	腿部
+feet	脚部
+Question	确认
+Warning	警告
+Error	错误
+Sorry	提示
+Pause	暂停
+Forward	前进
+Turn Right	向右转
+Turn Left	向左转
+Move right	向右横移
+Move Left	向左横移
+Move back	后退
+1st char 1st attack	角色 1 攻击招式 1
+2nd char 1st attack	角色 2 攻击招式 1
+3rd char 1st attack	角色 3 攻击招式 1
+4th char 1st attack	角色 4 攻击招式 1
+1st char 2nd attack	角色 1 攻击招式 2
+2nd char 2nd attack	角色 2 攻击招式 2
+3rd char 2nd attack	角色 3 攻击招式 2
+4th char 2nd attack	角色 4 攻击招式 2
+1st char 3rd attack	角色 1 攻击招式 3
+2nd char 3rd attack	角色 2 攻击招式 3
+3rd char 3rd attack	角色 3 攻击招式 3
+4th char 3rd attack	角色 4 攻击招式 3
+1st rune	符文 1
+2nd rune	符文 2
+3nd rune	符文 3
+4th rune	符文 4
+5th rune	符文 5
+6th rune	符文 6
+backspace rune	删除末尾符文
+cast spell	施法
+1st magic caster	选择施法者 1
+2nd magic caster	选择施法者 2
+3rd magic caster	选择施法者 3
+4th magic caster	选择施法者 4
+No operation	无操作
+Pass (cancel attack)	跳过（取消攻击）
+Pick up left near	拾取左侧近处物品
+Pick up right near	拾取右侧近处物品
+Pick up left far	拾取左侧远处物品
+Pick up right far	拾取右侧远处物品
+Pick up alcove	拾取壁龛物品
+Door switch	门开关
+Throw Left	向左投掷
+Throw Right	向右投掷
+Movement	移动
+Action	操作
+Primary	主要
+Secondary	备用
+Keyboard	键盘
+Mouse actions	鼠标操作
+All valid files	所有支持的文件
+All Valid Files	所有支持的文件
+All Files (*.*)	所有文件 (*.*)
+Invalid File!	文件无效
+Replace File?	替换文件？
+Invalid Directory!	目录无效
+Invalid Directory Selected. Please make sure the directory exists.	所选目录无效，请确认目录存在。
+Save As:	另存为
+Open:	打开
+Type a name...	输入文件名…
+Show Hidden Files and Folders	显示隐藏文件和文件夹
+Open	打开
+Save	保存
+Select	选择
+Cancel	取消
+OK	确定
+Selected File Name is longer than 256 characters.	所选文件名超过 256 个字符。
+Error opening directory! Make sure the directory exists and you have the proper rights to access the directory.	无法打开目录，请确认目录存在并且拥有访问权限。
+A file with the following filename already exists. Are you sure you want to replace the existing file?	同名文件已存在。要替换现有文件吗？
+Selected file doesn't exist. Make sure the file you are trying to open exists and the name matches including the extension.	所选文件不存在，请检查文件名及扩展名。
+Selected file either doesn't exist or is not supported. Please select a file with the following extensions...	所选文件不存在或格式不受支持。请选择下列扩展名的文件。
+Text Too Long	文字过长
+No keyboard shortcut !\nCheck that the csb.cfg file is available.	没有加载键盘快捷键。\n请检查 csb.cfg 文件。
+THE END.	终
+RESTART THIS GAME	重新开始游戏
+SAVE FILE ERROR	存档文件有误
+SELECT SAVE GAME	选择存档
+SAVES ARE DISABLED	当前无法存档
+LOAD CHAMPIONS	载入勇士
+SAVE CHAMPIONS	保存勇士
+MAKE NEW ADVENTURE	开启新的冒险
+REVERT	还原
+UNDO	撤销
+NINJA	忍者
+NEOPHYTE	入门
+NOVICE	新手
+APPRENTICE	学徒
+JOURNEYMAN	熟手
+CRAFTSMAN	能手
+ARTISAN	巧匠
+ADEPT	高手
+EXPERT	专家
+` MASTER	大师·一阶
+a MASTER	大师·二阶
+b MASTER	大师·三阶
+c MASTER	大师·四阶
+d MASTER	大师·五阶
+e MASTER	大师·六阶
+ARCHMASTER	宗师
+ JUST GAINED A 	晋升为
+ LEVEL!	！
+ HAS DIED.	阵亡了。
+ IS POISONED.	中毒了。
+NO AMMUNITION	没有弹药
+CAN'T REACH	够不着
+NOT ENOUGH MANA	法力不足
+STAMINA LEFT	剩余体力
+DUNGEON MASTER	地下城主
+ENTER	进入
+RESUME	继续
+THE END	终
+THE CAST	登场勇士
+GAME OVER	游戏结束
+RESURRECT	复活
+REINCARNATE	转生
+FOOD	食物
+WATER LEVEL	饮水
+HINT ORACLE	提示神谕
+DAROOU	达鲁
+HALK	哈尔克
+WU TSE	吴策
+AZIZI	阿齐齐
+LEIF	莱夫
+ELIJA	伊莱贾
+SYRA	西拉
+TIGGY	蒂姬
+TAMAL	塔玛尔
+IAIDO	伊艾多
+RUYITO CHIBURI	鲁伊托·奇布里
+ZED	泽德
+GANDO	甘多
+THURFOOT	瑟福特
+STAMM	斯塔姆
+LINFLAS	林弗拉斯
+WUUF	乌夫
+LEYLA	莱拉
+SHADOWSEEK	寻影者
+MOPHUS	莫弗斯
+CHANI	查妮
+SAYYADINA SIHAYA	萨雅迪娜·希哈娅
+BORIS	鲍里斯
+SONJA	索妮娅
+HAWK	霍克
+ALEX	亚历
+ANDER	山大
+HISSSSA	希萨
+GOTHMOG	戈斯莫格
+NABI	纳比
+THE PROPHET	先知
+ AND 	、
+% BONES	% 的骸骨
+PASS	跳过
+Key 1	键位 1
+Key 2	键位 2
+Sequence/timing error\nShould we quit?	回放顺序或时序不符。\n要退出回放吗？
+Playback error	回放错误
+End Of PlaybackFile	回放已结束
+Recorded with\nDifferent\nGraphics File	录制时使用了不同的图形数据。
+Recorded with\nDifferent\nCSBgraphics File	录制时使用了不同的扩展图形数据。
+Recorded with\nDifferent\ndungeon File	录制时使用了不同的地牢数据。
+Info	信息
+PROJECTILE DAMAGE %d	投射物伤害 %d
+Missed. Too slow: %d (required:%d)	攻击落空：速度 %d，至少需要 %d
+Diamond Edge so subtract 25%% from defense --> %d\n	钻石之锋削减 25%% 防御，现为 %d\n
+Executioner so subtract 12.5%% from defense --> %d\n	处刑者削减 12.5%% 防御，现为 %d\n
+attack failed because of bad luck!	运气不佳，攻击落空！
+divide by 2 because vorpal blade against material being	斩灵剑攻击实体目标时伤害减半。
+Attack failed because Vorpal	斩灵剑攻击无效。
+Cannot Allocate Memory	无法分配内存
+Extended features damaged	扩展数据已损坏
+This dungeon asks to create a recording file.\nDo you agree ?	这个地牢要求录制操作。是否同意？
+Error saving global variables	保存全局变量失败
+Replay Starting Random Error	回放的初始随机状态不符
+Illegal object	无效物品
+Duplicated Object	物品重复
+A Text Record has an illegal text index	一条文字记录的索引无效
+Help	帮助
+Insufficient Memory Allocated	分配的内存不足
+Cannot open ASCIIDUMP.TXT	无法打开 ASCIIDUMP.TXT
+Cannot find overlay	找不到叠加图层
+Incomplete Overlay Bitmap	叠加位图不完整
+Overlay too big	叠加图层过大
+Cannot find config.txt	找不到 config.txt
+Playback Paused	回放已暂停
+Cannot find 'graphics.dat'	找不到 graphics.dat
+Cannot find 'CSBgraphics.dat'	找不到 CSBgraphics.dat
+Can't open CSBgraphics.dat	无法打开 CSBgraphics.dat
+Cannot read SaveFile\nPerhaps not Utilized	无法读取存档，所选槽位可能没有存档。
+Too many logs\nShould we delete the existing logs\nand start a new set of logs	日志太多了。是否删除现有日志并开始一组新日志？
+Too many Record files	回放记录文件过多
+Decompressing playfile	正在解压回放文件
+Playback Plus line did not have 5 fields	回放记录行缺少字段，应为 5 个。
+Improper playfile format	回放文件格式无效
+No memory for playfile decompression	内存不足，无法解压回放文件。
+Cannot allocate memory for playfile expansion	无法分配解压回放所需的内存。
+Cannot find Sound	找不到音效
+Sound too short	音频过短
+Canceled	已取消
+ANTIVEN POTION	解毒药剂
+N	无
+X	—

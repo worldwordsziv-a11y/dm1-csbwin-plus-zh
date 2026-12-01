@@ -1,0 +1,41 @@
+# Build outputs & binaries
+build/
+dist/
+src/obj-*/
+src/csb.exe
+src/lsb.ico
+*.o
+*.obj
+*.res
+*.exe
+*.dll
+
+# Release archives & fonts (distributed via GitHub Releases, not git history)
+releases/*.zip
+releases/*.7z
+releases/*.rar
+fonts/*.otf
+fonts/*.ttf
+
+# Original copyrighted game data & user saves (NEVER commit)
+Dungeons/
+*.dat
+*.DAT
+*.bak
+*.BAK
+*.map
+config.txt
+imgui.ini
+Automap-Data/
+automap-walls-L*.csv
+automap-things-L*.csv
+
+# Local tool & Python caches
+__pycache__/
+*.pyc
+third_party/
+session-ses_*.md
+.claude/
+.superpowers/
+docs/superpowers/
+.gstack/

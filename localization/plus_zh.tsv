@@ -1,0 +1,556 @@
+Map	地图
+Statistics	统计
+The rules of CSBwin 17.6, so that a recording replays there too:\nno fountain drinking, no weapons recharged in the Vi altar,\nSHOOT experience as in graphics.dat, Launchers power 1,\nmonsters not vulnerable on attack.	采用 CSBwin 17.6 的规则，使录像也能在该版本回放。\n不能从喷泉饮水，重生祭坛不能给武器充能。\n射击经验按 graphics.dat 计算，发射器威力为 1。\n怪物攻击时不会变得更易受伤。
+Numbers	数据
+Health	生命
+Stamina	体力
+Load	负重
+Torso	躯干
+Head	头部
+Feet	脚部
+Legs	腿部
+Ready hand	副手
+Action hand	主手
+ (starving)	（饥饿）
+ (parched)	（口渴）
+ carried	 件随身物品
+, 	、 
+ with 	 · 
+UNARMED	徒手
+Other	其他
+Swing	挥击
+Thrust	突刺
+Club	钝击
+Parry	招架
+Steal	偷窃
+Fight	格斗
+Throw	投掷
+THROW BY HAND	徒手投掷
+Shoot	射击
+Identify	鉴定
+Heal	治疗
+Influence	感化
+Defend	防御
+Fire	火系
+Air	气系
+Earth	土系
+Lo Master	大师一阶
+Um Master	大师二阶
+On Master	大师三阶
+Ee Master	大师四阶
+Pal Master	大师五阶
+Mon Master	大师六阶
+ranks	次升级
+On successful casts	用于成功施法
+On failed casts	用于失败施法
+On meaningless spells	用于无效咒语
+On cleared runes	用于清除的符文
+Success rate	成功率
+All spells	全部法术
+CASTS	施法次数
+MANA	法力
+casts	次施法
+mana	点法力
+Successful casts	成功施法
+Cast rate	施法成功率
+Wasted casts	失败或无效的施法
+Successful mana	有效法力
+Mana rate	法力利用率
+Wasted mana	浪费的法力
+(no spell)	（无效咒语）
+(no runes)	（未输入符文）
+Power rune only	仅输入威力符文
+Shield action	护盾动作
+Heal action	治疗动作
+Spells from items	道具法术
+Mana potion	法力药剂
+Strength	力量
+Dexterity	敏捷
+Cure poison	解毒
+Shield	护盾
+Fire shield	火焰护盾
+Shield party	队伍护盾
+Darkness	黑暗术
+Torch	魔法火炬
+Light	光明术
+Open door	开门术
+Footprints	显示足迹
+See-through-walls	透视墙壁
+Invisibility	隐形术
+Poison potion	毒药
+Poison bolt	毒弹
+Poison cloud	毒雾
+Weaken nonmaterial	削弱非实体怪物
+Fireball	火球术
+Lightning	闪电术
+Zokathra	佐卡斯拉
+How much of the dungeon the party found	地牢探索进度
+What the party found, of all the dungeon holds: the levels not visited yet count too.	显示队伍在整个地牢的发现比例，尚未到过的楼层也计入总数。
+What the party found on this level, of all the level holds.	显示队伍在本层的发现比例。
+How the party played	队伍行动表现
+%s: play style	%s 的行动表现
+What they trained here	本层练习内容
+ The whole dungeon: the levels not visited yet count too.	 整个地牢都计入，包括尚未到过的楼层。
+ This level only.	 仅统计本层。
+Eight rates from 0 to 100%. Bigger is better, apart from Melee share and Potion healing, which show a way of playing.	八项指标均为 0% 至 100%。近战占比和药剂治疗占比反映玩法，其余指标越高越好。
+Explored	已探索
+Switches	机关
+Melee share	近战占比
+Casts worked	有效施法
+Blows avoided	避开攻击
+Defences	伤害减免
+Potion healing	药剂治疗占比
+Mana regen	法力恢复
+Food & water	食物与饮水
+Hits ÷ Attacks, as on the Combat tab: the part of the attacks aimed at a monster (blows, missiles and Fuse) that hit it.	命中次数除以对怪物的攻击次数，包含近战、投射物和融合动作。
+Melee ÷ Damage dealt: the part of the damage dealt with blows at close range, by weapons or bare hands. The rest was dealt by throws, shots and spells. A way of playing, not a score.	近战伤害占全部对敌伤害的比例，包括武器和徒手攻击。其余伤害来自投掷、射击或法术。
+Successful ÷ (Successful + Failed), from the Magic tab's Casts: the part of the real spells cast that worked. Failed: the champion needed more practice, or had no empty flask for a potion. Meaningless casts (runes that form no spell) are left out: a wrong rune is no failure of skill. Spells from staffs and wands are not among them.	在有效符文配方的施法尝试中成功的比例。技能不足或缺空药瓶算失败，无效咒语和道具法术不计入。
+The part of the Monster attacks received that did no damage: Dodged, Lucky, Too weak and Blocked, as on the Survival tab. A theft and a monster's missile or spell are not among the attacks.	遭到怪物攻击时未受伤的比例，包括闪避、幸运躲避、攻击过弱和格挡。偷窃、怪物投射物及法术不计入。
+The part of the harm the defences stopped: Damage reduced ÷ (Damage taken + Damage reduced), as on the Survival tab. Damage taken also holds harm no defence touches, such as poison, starvation and falls, which keeps this rate low.	防御减免的伤害占减免前总伤害的比例。总伤害还包括中毒、饥渴和坠落等无法防御的伤害。
+Potions ÷ Healed: the part of the hit points won back that came from potions; the rest came from regeneration and the heal action. A way of playing, not a score.	用药剂恢复的生命占全部生命恢复量的比例。其余生命来自自然恢复和治疗动作。
+The part of the mana regeneration the champions actually got: Regeneration ÷ (Regeneration + Regeneration lost), as on the Magic tab. Regeneration is lost while a champion's mana is full: spend mana before it fills up to use it.	勇士实际获得的自然法力恢复占可恢复总量的比例。法力已满时，额外的自然恢复会被浪费。
+The part of the food and water not wasted: (Food gained + Water gained) ÷ all the food and water eaten and drunk, as on the Food & items tab. The rest is the Food and Water wasted (over full): eaten or drunk while full, it did not fit.	食物和水实际补充的总量占摄入总量的比例。吃饱或喝足后继续摄入的部分会被浪费。
+Ranks per class	各职业等级
+Each champion's rank in each class. The edge is the best rank any champion reached; the rings carry the ranks' names.	显示每位勇士的各职业等级。最外圈是队伍达到的最高等级，各圈标有等级名称。
+The experience each champion gained on this level, by class. The edge is the biggest gain.	按职业显示每位勇士在本层获得的经验，最外圈对应最高经验增量。
+Where the mana went	法力去向
+Each champion's mana spent, by what it bought. A champion's shape adds up to 100%, so a bigger shape is a different split, not more mana.	显示每位勇士的法力用在了哪里。每人的用途占比合计 100%，图形大小反映分配情况。
+Who carried what	队伍贡献分布
+Each champion's share of the party's total. The dashed ring is an even share: outside it, a champion did more than their part.	显示每位勇士占队伍总量的比例。虚线圈代表平均份额，超出虚线表示高于平均。
+Attack	攻击
+Blows, shots and throws, by weapon: each action with the class and hidden skill it trained.	按武器统计近战、射击和投掷，并列出每个动作练到的职业与隐藏技能。
+Each time a monster attacks a champion, hit or miss, the champion gains Parry (Fighter).	每次遭到怪物攻击，无论是否命中，勇士都会获得战士系的招架经验。
+War Cry, Calm, Brandish, Blow Horn and the like: they train Influence (Priest).	战吼、安抚、挥舞和吹号角等动作会提升祭司系的感化经验。
+Every cast, the failed ones too, by the class it trained.	按获得经验的职业统计每次施法，施法失败也计入。
+Items and scripts of the dungeon that raise a skill.	记录由地牢物品和脚本提升的技能经验。
+Mana in	法力恢复
+Mana out	法力消耗
+Casts	施法
+Harm	受伤
+Monster attacks	怪物攻击
+Wipes and reloads	全灭与读档
+Food and water	食物与饮水
+Items	物品
+Movement	移动
+Travel	行进
+Time	时间
+Asleep	睡眠
+Discoveries	发现
+Doors	门
+Door buttons	门的按钮
+Formation	阵形
+Against the best	与最高纪录比较
+All	全部
+Armor	护甲
+Attribute	属性
+Champions side by side	勇士并排对照
+Class	职业
+Current	当前
+Food	食物
+From chest	来自宝箱
+How	方式
+Killed by	击杀者
+Kinetic	物理
+List	列表
+Max	上限
+Monster	怪物
+Number	统计项
+On / from	目标／来源
+Party best	队伍最佳
+Party totals	队伍合计
+Picked up	已拾取
+Picture	图示
+Rank now	当前等级
+Show	显示
+Skill	技能
+Slot	栏位
+Source	来源
+Spell	法术
+Tick	刻
+Water	水
+Weight	重量
+With	使用
+Attributes	属性
+Eaten and drunk	饮食
+Experience by source	经验来源
+Inventory	物品栏
+Key numbers	关键数据
+Ranks	等级
+Skills	技能
+  - Map testing aids (map_debug): what they do is not recorded,\n    so no replay can follow them\n	  - 地图调试功能（map_debug）的操作不会写入录像，回放时无法重现。\n
+Go to this tick and pause there (type a number, Enter), ahead or behind; 0 goes back to the start. Empty clears a pause ahead.	输入刻数后按回车，回放会跳到该处并暂停。输入 0 回到开头，留空则取消预设暂停。
+Replays a recording to its end at full speed, then records on into\nthe same file: one recording over several sessions. At the prison door.	在地牢入口使用。以最高速度回放到结尾，然后续录到同一个文件，可分多次游玩完成一份录像。
+Dealing damage	造成伤害
+Melee	近战
+Ranged	远程
+Hit rate	命中率
+Damage per hit	单次命中伤害
+Other actions	其他动作
+Friendly fire caused	误伤队友
+Weapons	武器
+Weapon	武器
+All weapons	全部武器
+Tries	尝试
+Rate	命中率
+Avg	平均
+damage	点伤害
+kills	次击杀
+By champions	勇士击杀
+Everything	全部
+Mana generated	恢复法力
+Regeneration	自然恢复
+Mana potions	法力药剂
+Regeneration lost (mana full)	法力已满时损失的恢复量
+Mana spent	消耗法力
+Mana on successful casts	成功施法消耗
+Mana success rate	有效法力占比
+Mana wasted	浪费法力
+Mana on failed casts	施法失败时消耗
+Mana on meaningless spells	无效法术消耗
+Runes cleared	清除符文
+Not cast yet	尚未施放
+Spells cast	施法次数
+Successful	成功
+Cast success rate	施法成功率
+Wasted	浪费
+Failed	失败
+Meaningless	无效
+Healed	恢复生命
+Own brews	自己配制
+Brewed by others	队友配制
+Found	拾得
+Heal action	治疗动作
+Healing given	提供治疗
+Monster attacks received	遭怪物攻击
+Hits taken	被命中
+Lucky	幸运躲避
+Too weak	攻击过弱
+Fire and spell shields	火焰与法术护盾
+Shields in hand	手持盾牌
+Shield potion	护盾药剂
+Party shield	队伍护盾
+Stance	姿态
+Wound penalty	伤势减益
+Sleep penalty	睡眠减益
+Eaten	进食
+Drunk	饮用
+Food wasted (over full)	因吃饱而浪费的食物
+Water wasted (over full)	因喝饱而浪费的水
+Monster bumps	被怪物阻挡
+Telefrags	传送撞击
+Telefragged	被传送撞死
+Landings	坠落撞击
+Climb landings	攀爬落地撞击
+Stair dances	连续上下楼梯
+Dance moves	连续换层次数
+Strict stair dances	未离开楼梯的连续换层
+Strict dance moves	楼梯内连续换层次数
+Formation changes	阵形变更
+Swapped places	互换位置
+To an empty place	移至空位
+Put back in place	放回原位
+Swapped aside	被换到其他位置
+Time (ticks)	时间（刻）
+Asleep (ticks)	睡眠时间（刻）
+Doors bashed open	破门
+Smashed	砸开
+Shot open	射开
+By spell	以法术打开
+Opened with Zo	用 Zo 打开
+Opened with button	用按钮打开
+Closed with button	用按钮关闭
+Chests opened	打开宝箱
+Scrolls read	阅读卷轴
+Wall texts read	阅读墙文
+Champions seen	发现勇士
+Champions viewed	查看勇士
+By doors	被门击杀
+Into pits	跌入陷坑
+Other causes	其他原因
+Monsters killed	击杀怪物
+Landed on	被坠落撞击
+Experience gained	获得经验
+Ranks gained	提升等级
+Biggest hit	单次最高伤害
+Biggest spell hit	单目标最高法术伤害
+Biggest spell in all	单次法术最高总伤害
+Most kills at once	单次最多击杀
+Kills without a scratch	无伤击杀
+Biggest hit taken	单次承受最高伤害
+Biggest spell hit taken	单次承受最高法术伤害
+Closest call	最低剩余生命
+Biggest heal	单次最高治疗量
+Most mana on one spell	单次法术最高耗蓝
+Biggest experience gain	单次最高经验
+Heaviest load	最大负重
+Longest fall	最长坠落
+Longest teleport chain	最长连续传送
+Longest sleep	最长睡眠
+Most poison at once	单次最高中毒量
+Longest poisoned	最长中毒时间
+Most poisonings in a row	最多连续中毒次数
+Most wounds at once	同时受伤最多部位
+Most wounds from one blow	单次攻击造成最多伤势
+Poison doses suffered	承受毒素剂量
+Wounds suffered	所受伤势
+Most poison doses at once	同时中毒最多剂量
+Most poison per 36 ticks	每 36 刻最高毒素伤害
+Biggest melee hit	单次最高近战伤害
+Biggest ranged hit	单次最高远程伤害
+Longest stair dance	最长连续上下楼梯
+Longest strict stair dance	未离开楼梯的最长连续换层
+Neophyte	入门
+Novice	新手
+SPELL DAMAGE	法术伤害
+%s's %s skill reached %s!	%s的%s熟练度提升至%s！
+%s needs more %s practice to cast this spell.	%s还需提高%s熟练度，才能施展这道法术。
+%s's rune combination does not form a spell.	%s输入的符文未组成有效法术。
+%s needs to hold an empty flask to brew a potion.	%s需要手持空药瓶才能调制药剂。
+THAT IS A DIFFICULT SPELL.  STUDY IT.	这道法术很难，还需要钻研。
+THE SPELL FIZZLES.	法术未能生效。
+THE SPELL FIZZLES AND DIES.	法术尚未成形便消散了。
+THIS SPELL IS TOO DIFFICULT.	这道法术太难了。
+% NEEDS MORE PRACTICE WITH THIS SPELL.	%还需要多练习这道法术。
+THIS SPELL REQUIRES A COMPONENT.	施展这道法术需要材料。
+LIZAR OF MAKAN	马坎的蜥蜴人
+Apprentice	学徒
+Journeyman	熟练者
+Craftsman	工匠
+Artisan	巧匠
+Adept	行家
+Expert	专家
+Master 1	大师一阶
+Master 2	大师二阶
+Master 3	大师三阶
+Master 4	大师四阶
+Master 5	大师五阶
+Master 6	大师六阶
+Archmaster	宗师
+Swing (hidden fighter skill)	挥击（战士）
+Thrust (hidden fighter skill)	突刺（战士）
+Club (hidden fighter skill)	钝击（战士）
+Parry (hidden fighter skill)	招架（战士）
+Steal (hidden ninja skill)	偷窃（忍者）
+Fight (hidden ninja skill)	格斗（忍者）
+Throw (hidden ninja skill)	投掷（忍者）
+Shoot (hidden ninja skill)	射击（忍者）
+Identify (hidden priest skill)	鉴定（祭司）
+Heal (hidden priest skill)	治疗（祭司）
+Influence (hidden priest skill)	感化（祭司）
+Defend (hidden priest skill)	防御（祭司）
+Fire (hidden wizard skill)	火系（法师）
+Air (hidden wizard skill)	气系（法师）
+Earth (hidden wizard skill)	土系（法师）
+Water (hidden wizard skill)	水系（法师）
+Hits ÷ Attacks.	命中次数除以攻击次数。
+The part of Monsters killed that the champions killed. The rest were crushed by doors, fell into pits, were telefragged, landed on or died some other way.	由勇士造成的击杀。其余击杀来自门、陷坑、传送撞击、坠落撞击等原因。
+Damage ÷ Hits, as Damage per hit on the Combat page. The spells a weapon or staff casts (FIREBALL, INVOKE...) are in it: a fireball that hurts a whole group is one hit with all of its damage, so they raise it. Open the weapon for each option's own.	总伤害除以命中次数。武器或法杖释放的法术也计入。一次火球若伤到整组怪物，仍只算一次命中。展开武器可查看各动作的平均值。
+Blows, missiles and the spells the weapon or staff casts. With the Damage of the Spells table it adds up to Damage dealt.	包括近战、投射物，以及武器或法杖释放的法术。与法术表中的伤害相加得到总伤害。
+Damage this champion's missiles, spells and poison clouds did to the own party. Not part of Damage dealt.	这名勇士的投射物、法术或毒雾对己方队伍造成的伤害，不计入对敌伤害。
+Blows, missiles and Fuse aimed at a monster. Other actions are not counted here, but are in the Weapons table's Tries.	统计针对怪物的近战、投射物和融合动作。其他动作计入武器表的「尝试」。
+Blows and missiles, and the actions that cannot hit (War Cry, Calm...). The Combat page's Attacks leaves those out; its Other actions counts them.	包括近战、投射物，以及战吼、安抚等无命中判定的动作。后者在战斗页计入「其他动作」。
+Hits out of the tries that can hit; actions that cannot hit are left out. A rate cannot be shared out: sorted by it, the Who bar splits Tries, and its hovertext has each champion's rate.	命中次数除以有命中判定的尝试次数。按命中率排序时，角色栏显示各人的尝试占比，悬停可查看各自命中率。
+CAN'T FIND SAVED GAME	找不到存档
+Overview	总览
+Combat	战斗
+Magic	魔法
+Survival	生存
+Food & items	食物与物品
+Exploration	探索
+Monsters	怪物
+Experience	经验
+Records	纪录
+Profile	进度
+Champions	勇士
+Party	队伍
+Whole run	全程
+Fighter experience	战士经验
+Ninja experience	忍者经验
+Priest experience	祭司经验
+Wizard experience	法师经验
+best: 	最高等级：
+XP gained	点经验
+the hidden skills under each class	各职业的隐藏技能
+click a line to fold it	点击行可展开或收起
+wounded	受伤
+Per level	按楼层
+Lv	楼层
+Export as HTML...	导出 HTML…
+No statistics yet.	暂无统计数据。
+No attacks.	尚未攻击。
+No spells cast.	尚未施法。
+None.	无。
+Nobody died.	无人死亡。
+Nothing eaten or drunk.	尚未进食或饮水。
+No items picked up or used in walls.	尚未拾取物品，也未在墙上使用物品。
+No monsters killed.	尚未击杀怪物。
+No new rank yet.	尚未提升等级。
+No champion in the party.	队伍中还没有勇士。
+Carries nothing.	未携带物品。
+On the cursor:	光标持有物品
+nothing	无
+none	无
+Depth	深度
+Level	楼层
+The party	队伍
+Share	占比
+Share of party	队伍占比
+Who: Experience	经验分布
+Who	角色
+When	时间
+Where	地点
+Value	数值
+Total	合计
+Name	名称
+Item	物品
+Action	动作
+Count	次数
+Damage	伤害
+Attacks	攻击次数
+Hits	命中
+Misses	未命中
+Kills	击杀
+Deaths	死亡
+Resurrected	复活次数
+Party wiped out	队伍全灭
+Reloads	读档次数
+Damage taken	承受伤害
+Damage dealt	造成伤害
+Damage reduced	减免伤害
+Healing	治疗
+Wounds	伤势
+Poison	中毒
+Poisoned	中毒次数
+Dodged	闪避
+Blocked	格挡
+Resistance	抗性
+Protection	防护
+Armour	护甲
+Wisdom	智慧
+Vitality	活力
+Food gained	补充食物
+Water gained	补充水分
+Potions	药剂
+Potions drunk	饮用药剂
+Potions brewed	配制药剂
+Items picked up	拾取物品
+Used in walls	在墙上使用
+Steps	步数
+Tiles walked	走过格数
+Tiles explored	探索格数
+Explored rate	探索率
+Teleports	传送次数
+Turns	转向次数
+Arrivals	抵达次数
+Wall bumps	撞墙次数
+Stair changes	楼梯换层
+Pit falls	掉入陷坑
+Pit climbs	攀下陷坑
+Rank	等级
+Mana	法力
+Spells	法术
+Fighter	战士
+Ninja	忍者
+Priest	祭司
+Wizard	法师
+Completion, level by level	各层完成度
+Each cell: what the party found on that level, of all the level holds. Under half in orange. Click a level to pick it.	每格显示队伍在该层的发现比例。低于一半时以橙色显示。点击楼层即可查看。
+The statistics could not be written to	无法写入统计文件
+The statistics were written to	统计文件已保存到
+The file holds every page and level and opens in any web browser.	文件包含所有页面和楼层，可用浏览器打开。
+Replay	回放
+Record	录制
+Recording	录制中
+REC	录制中
+Continue recording	续录
+Continue recording...	继续录制…
+Resume	继续
+Paused	已暂停
+Pause the replay (Space)	暂停回放（空格）
+Resume the replay (Space)	继续回放（空格）
+Stop replay, play on from here	结束回放，从当前位置接手
+Replay ended at tick %d: you play on from here	回放在第 %d 刻结束，现在可以接手
+Replay ended	回放已结束
+Go back	后退
+Back in the replay:	回退到指定刻
+back to %d	回到第 %d 刻
+pause at %d	在第 %d 刻暂停
+pause at	暂停于
+Faster (+)	加速（+）
+Slower (-)	减速（-）
+tick	刻
+Back %d ticks (Down)	后退 %d 刻（下方向键）
+Back %d ticks (Left)	后退 %d 刻（左方向键）
+Back %d ticks (Page Down)	后退 %d 刻（Page Down）
+Fast forward %d ticks (Up)	快进 %d 刻（上方向键）
+Fast forward %d ticks (Right)	快进 %d 刻（右方向键）
+Fast forward %d ticks (Page Up)	快进 %d 刻（Page Up）
+(fewer sounds)	（音效减少）
+(no sounds)	（静音）
+Cannot read that recording.	无法读取该录像。
+Cannot write to that recording.	无法写入该录像。
+Records this game from here into a RecordNNNNN.log in the logs folder.	从当前位置开始录制，保存为 logs 目录下的 RecordNNNNN.log。
+Recording into a RecordNNNNN.log in the logs folder. Choose again to stop.	正在录制到 logs 目录下的 RecordNNNNN.log。再次选择可停止。
+Recording starts at the prison door of the next game, or when a saved game is loaded.	录制将在下次新游戏进入石门或读取存档时开始。
+Records the next game, from its prison door or when a saved game is loaded.	在下次新游戏进入石门或读取存档时开始录制。
+A recording is being written: choose Record to stop it first.	正在写入录像，请先选择「录制」停止。
+Not while a replay runs.	回放期间无法使用。
+A replay plays by the rules it was recorded with.	回放沿用录制时的规则。
+The rules stay as they were when the recording started.	录制期间沿用开始录制时的规则。
+Switch to the CSBwin 17.6 rules (Nostalgia Mode)?	切换到 CSBwin 17.6 的怀旧规则吗？
+Turn the map testing aids off until CSB starts again?	关闭地图调试工具，直到下次启动吗？
+Switch to the CSBwin 17.6 rules (Nostalgia Mode)\nand turn the map testing aids off until CSB starts again?	切换到 CSBwin 17.6 的怀旧规则，并关闭地图调试工具直到下次启动吗？
+The replay opens again %d ticks before the tick it ended at (%d)	再次打开时会定位到结束点前 %d 刻，结束点为 %d 刻。
+Going back uses a snapshot taken every %d ticks: %d so far, %.1f MB	回退使用每隔 %d 刻保存的快照，目前有 %d 个，占 %.1f MB。
+This recording will replay only in this version of CSB,\nnot in CSBwin 17.6:\n	这份录像只能在此版本回放。CSBwin 17.6 无法回放。\n
+You have played %d ticks since the replay ended.\nGoing back discards them.	回放结束后已进行了 %d 刻。回退会丢弃这段进度。
+Hide these buttons until the next replay	隐藏这些按钮，直到下次回放
+FOLLOW	跟随
+PLEASE CHOOSE A\nSAVE GAME SLOT	请选择存档槽
+CSBGAME	存档 1
+CSBGAME2	存档 2
+CSBGAME3	存档 3
+CSBGAME4	存档 4
+VI\nALTAR OF\nREBIRTH	重生祭坛
+VI ALTAR OF REBIRTH	重生祭坛
+FOL	跟随
+VISION	视野
+VIS	视野
+FOG	迷雾
+EXPLORED	已探索
+EXPL	探索
+ALL	全部
+TINT	高亮
+WALKED	足迹
+SPOILERS	剧透
+SPOIL	剧透
+SEEN	已见
+LEARNED	已知
+LRND	已知
+SHOW	显示
+EXPORT	导出
+LEVEL	楼层
+LEVELS	楼层
+THIS LEVEL	本层
+VISITED	已到达
+PICK	选择
+REPLACE	替换
+NOT VISITED	未到过
+HIDDEN	隐藏
+SHOWN	显示
+FLOOR DECORATIONS	地面装饰
+WALL DECORATIONS	墙面装饰
+WALL WRITING	墙上文字
+WEAPONS	武器
+ARMOUR	护甲
+POTIONS	药剂
+SCROLLS	卷轴
+CHESTS	箱子
+KEYS	钥匙
+OTHER ITEMS	其他物品
+MONSTERS	怪物
+MECHANISMS	机关
+PARTY	队伍
+SEARCH	搜索
+MAP	地图
+LEGEND	图例

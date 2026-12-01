@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@TITLE@</title>
+<style>
+  :root{--bg:#15130f;--fg:#cfc6b4;--muted:#9a917f;--line:#2c2822;--gold:#e0b64a}
+  body{margin:0;background:var(--bg);color:var(--fg);font:13px/1.45 system-ui,sans-serif}
+  header{padding:10px 16px;border-bottom:1px solid var(--line)}
+  h2{margin:0 0 4px;font-size:16px;color:#eee3c8}
+  .sub{color:var(--muted);margin:0;max-width:1200px}
+  .sub b{color:#ffcc33}
+  #wrap{margin:10px 16px}
+  canvas{display:block;image-rendering:pixelated;background:#0c0b09}
+  #c{touch-action:none}
+  #c{cursor:grab} #c.drag{cursor:grabbing}
+  /* A phone has no mouse and no room: the mouse help goes, the map gets the screen */
+  @media (max-width:700px){.help{display:none} #wrap{margin:8px 16px} header{padding:8px 16px}}
+</style></head><body>
+<header>
+  <h2>@TITLE@</h2>
+  <p class="sub">@SUBTITLE@<span class="help"><br>
+  Drag pans, the wheel zooms, hover a cell for what is there. <b>?</b> on the bar over the map lists every button and key. Right-click a cell for your own marks; the page forgets them when it is closed.</span></p>
+</header>
+<div id="wrap"><canvas id="tb"></canvas><canvas id="c"></canvas></div>

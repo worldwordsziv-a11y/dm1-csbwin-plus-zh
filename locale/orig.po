@@ -1,0 +1,1633 @@
+# objects held in hand, extracted from graphics.dat entry 556
+# not exactly a po file, but it allows to have colors for comments with editors which know how to colorize po files
+APPLE
+ARMET
+ARROW
+ASHES
+AXE
+BARBARIAN HIDE
+BASINET
+BEZERKER HELM
+BLUE GEM
+BLUE PANTS
+BOLT BLADE
+BONES
+BOOTS OF SPEED
+BOULDER
+BOW
+BREAD
+BRO POTION
+BUCKLER
+CALISTA
+CAPE
+CASQUE 'N COIF
+CHEESE
+CHEST
+CHOKER
+CLOAK OF NIGHT
+CLUB
+COMPASS
+COPPER COIN
+CORBAMITE
+CORN
+CROSSBOW
+CROSS KEY
+CROWN OF NERRA
+DAGGER
+DANE POTION
+DELTA
+DES POTION
+DEXHELM
+DIAMOND EDGE
+DRAGON SPIT
+DRAGON STEAK
+DRUMSTICK
+EE POTION
+EKKHARD CROSS
+ELVEN BOOTS
+ELVEN DOUBLET
+ELVEN HUKE
+EMERALD KEY
+EMPTY FLASK
+EYE OF TIME
+FALCHION
+FINE ROBE
+FLAMEBAIN
+FLAMITT
+FOOT PLATE
+FUL BOMB
+FURY
+GEM OF AGES
+GHI
+GHI TROUSERS
+GOLD COIN
+GOLD KEY
+GREAVE OF DARC
+GREAVE OF LYTE
+GREEN GEM
+GUNNA
+HALTER
+HARDCLEAVE
+HELMET
+HELM OF DARC
+HELM OF LYTE
+HIDE SHIELD
+HORN OF FEAR
+HOSEN
+ILLUMULET
+IRON KEY
+JEWEL SYMAL
+KATH BOMB
+KEY OF B
+KIRTLE
+KU POTION
+LARGE SHIELD
+LEATHER BOOTS
+LEATHER JERKIN
+LEATHER PANTS
+LEG MAIL
+LEG PLATE
+LOCK PICKS
+MACE
+MACE OF ORDER
+MAGICAL BOX
+MAGNIFIER
+MAIL AKETON
+MA POTION
+MASTER KEY
+MIRROR OF DAWN
+MITHRAL AKETON
+MITHRAL MAIL
+MON POTION
+MOONSTONE
+MORNINGSTAR
+NETA POTION
+ONYX KEY
+OPEN CHEST
+OPEN SCROLL
+ORANGE GEM
+PENDANT FERAL
+PEW BOMB
+PLATE OF DARC
+PLATE OF LYTE
+POISON DART
+POLEYN OF DARC
+POLEYN OF LYTE
+POWERTOWERS
+RABBIT'S FOOT
+RA BOMB
+RA KEY
+RAPIER
+ROBE
+ROCK
+ROPE
+ROS POTION
+RUBY KEY
+SABRE
+SAMURAI SWORD
+SANDALS
+SAPPHIRE KEY
+SAR POTION
+SCEPTRE OF LYF
+SCREAMER SLICE
+SCROLL
+SHIELD OF DARC
+SHIELD OF LYTE
+SILK SHIRT
+SILVER COIN
+SKELETON KEY
+SLAYER
+SLING
+SMALL SHIELD
+SNAKE STAFF
+SOLID KEY
+SPEEDBOW
+SQUARE KEY
+STAFF
+STAFF OF CLAWS
+STAFF OF MANAR
+STICK
+STONE CLUB
+STORMRING
+SUEDE BOOTS
+SWORD
+TABARD
+TEOWAND
+THE CONDUIT
+THE FIRESTAFF
+THE HELLION
+THE INQUISITOR
+THROWING STAR
+TOPAZ KEY
+TORCH
+TORSO PLATE
+TOURQUOISE KEY
+TUNIC
+UM POTION
+VEN POTION
+VI POTION
+VORPAL BLADE
+WAND
+WATER
+WATER FLASK
+WATERSKIN
+WINGED KEY
+WOODEN SHIELD
+WORM ROUND
+YA POTION
+YEW STAFF
+ZOKATHRA SPELL
+ZO POTION
+# Menus
+File
+Select dungeon.dat...
+Select graphics.dat...
+Select playback file...
+Load saved game
+Save game
+Playback..
+Save params
+Quit
+Misc
+Keyboard shortcuts
+Party coordinates
+Non-CSB Items
+DM Rules
+Truetype text replacement
+Save to report.txt
+Extended character info...
+Launchers power
+Monsters vulnerable on attack
+Filter DSA door sounds (for Conflux/DMCoE!)
+Nostalgia Mode
+Speed
+Glacial
+Molasses
+Very Slow
+Slow
+Normal
+Fast
+Quick as a bunny
+Faster Than Light
+Extra Ticks
+Player Clock
+# Buttons interface (start screen)
+QUIT
+DUNGEON
+UTILITY
+HINT
+I AM READY, MASTER
+WHAT IS YOUR WISH?
+# dungeon.dat, raw text
+DAROOU\n\n
+HALK\nTHE BARBARIAN\n
+THE BARBARIAN
+WU TSE\nSON OF HEAVEN\n
+SON OF HEAVEN
+AZIZI\nJOHARI\n
+JOHARI
+HALL OF\nCHAMPIONS
+LEIF\nTHE VALIANT\n
+THE VALIANT
+ELIJA\nLION OF YAITOPYA\n
+LION OF YAITOPYA
+SYRA\nCHILD OF NATURE\n
+CHILD OF NATURE
+TIGGY\nTAMAL\n
+IAIDO\nRUYITO CHIBURI\n
+ZED\nDUKE OF BANVILLE\n
+DUKE OF BANVILLE
+GANDO\nTHURFOOT\n
+TEST YOUR\nSTRENGTH
+NONE SHALL\nPASS
+STAMM\nBLADECASTER\n
+BLADECASTER
+LINFLAS\n\n
+WUUF\nTHE BIKA\n
+THE BIKA
+LEYLA\nSHADOWSEEK\n
+MOPHUS\nTHE HEALER\n
+THE HEALER
+CHANI\nSAYYADINA SIHAYA\n
+BORIS\nWIZARD OF BALDOR\n
+WIZARD OF BALDOR
+SONJA\nSHE DEVIL\n
+SHE DEVIL
+HAWK\nTHE FEARLESS\n
+THE FEARLESS
+ALEX\nANDER\n
+YA BRO\nCREATES A\nMAGICAL SHIELD\nPOTION
+DRINK THESE TO\nGAIN MAGICAL\nDEFENSE
+PUT THE GEM\nBACK...
+THIS WALL SAYS\nNOTHING
+STEP INSIDE\nTAKE A RIDE
+SHORTCUT
+TO CLOSE PIT\nLEAVE A\nVALUABLE\nON FLOOR
+WELCOME BACK\nBRAVE\nADVENTURERS.
+TURN BACK
+INVOKE FUL\nFOR A MAGIC\nTORCH
+THIS FOUNTAIN\nACCEPTS ONE\nWISH.
+CASTING VI BRO\nINTO A FLASK\nCREATES A\nSERUM FOR\nCURING POISON.
+CASTING VI\nINTO A FLASK\nCREATES A\nSERUM THAT\nHEALS WOUNDS.
+CHOOSE YOUR\nDOOR\nCHOOSE YOUR\nFATE
+DES VEN WILL\nCONJURE A\nPOISON SPELL.
+SOME DOORS CAN\nBE OPENED WITH\nA ZO SPELL.
+THE MATRIX
+YA WILL CREATE\nA STAMINA\nPOTION.
+YOU MUST PAY\nFOR YOUR\nENTRANCE.
+CAST YOUR\nINFLUENCE\nCAST YOUR\nMIGHT
+ONLY THE TOUCH\nOF THE PROPER\nSPELL WILL\nFREE THE GEM\nAND ONLY THE\nFIRESTAFF CAN\nPOSSESS IT.
+TIME IS OF\nTHE ESSENCE
+THE SPELL\nOH VEN\nCAST A CLOUD\nOF POISON.
+HIT AND RUN
+VI\nALTAR OF\nREBIRTH
+FIREBALL\n\nFUL IR.\n\nFIRE SHIELD\n\nFUL BRO NETA.
+LIGHT\nOH IR RA.\n\nDARKNESS\nDES IR SAR.
+PREPARE TO\nMEET YOUR DOOM
+DONT LET A\nCLOSED DOOR\nSTOP YOU
+DANGER\n\nENTER WITH\nCAUTION
+CLEAN FLASKS
+NOTES\nSCROLLS\nFORMULAS\nSPELLS
+FOUR POTIONS\nFOR BOOSTING\nSKILLS\n\nFUL BRO KU\nOH BRO ROS\nYA BRO DAIN\nYA BRO NETA
+THIS IS MY\nPRISONER. LET\nHIM SUFFER.
+THE SPELL\nYA BRO ROS\nLEAVES A TRAIL\nOF MAGIC\nFOOTPRINTS.
+YOU WILL\nREGRET THAT.
+TREASURE\nSTORES
+CREATURE\nCAVERN
+LIGHTNING BOLT\n\nOH KATH RA.
+THE SPELL\nOH EW RA\nBESTOWS MAGIC\nVISION.
+SHIELD POTION\n\nYA BRO.\n\nMAGIC SHIELD\n\nYA IR.
+MANA POTION\n\nZO BRO RA\nCREATES A PURE\nMANA POTION.
+INVISIBILITY\n\nOH EW SAR
+ROOM OF THE\nGEM
+STORE ROOMS
+THE RIDDLE\nROOM
+HARD AS ROCKS\nBLUE AS SKY\nTWINKLE IN\nWOMANS EYE
+I ARCH YET\nHAVE NO BACK
+I AM ALL\nI AM NONE
+A GOLDEN\nHEAD AND TAIL\nBUT NO\nBODY
+CHOOSE A DOOR
+THE VAULT
+NEITHER CHAOS\nNOR ORDER IS\nTRULY BALANCED
+THE GRAVE OF\nKING MILIAS\nTHE GOLDEN\nWHO EVEN
+IN DEATH\nTHIRSTS FOR\nBULLION.
+THE GRAVE OF\nKING FILIUS\nEXPLORER OF\nCOMBINATIONS
+BALANCE IS THE\nULTIMATE GOOD
+STEP RIGHT UP\nGOING DOWN...
+HA HA HA
+THE FIRESTAFF\nCAN RESTORE\nBALANCE OR\nDESTROY IT.
+IF YOU WANT TO\nSTAY ALIVE YOU\nBETTER TURN\nAND RUN
+THE POWER GEM\nIS SEALED IN\nTHE MOUNTAIN\nBY A STRANGE\nMAGICAL FORCE.
+I HATE COWARDS
+I DONT LIKE TO\nBE IGNORED
+THE TOMB OF\nTHE FIRESTAFF
+SUNDRY\nSUPPLIES
+ZOKATHRA MIGHT\nCREATE A\nPLASMA THAT\nCOULD BURN\nTHROUGH THE\nAMALGAM\nENCASING THE\nGEM.
+CHAMBERS OF\nTHE GUARDIAN
+I FEAR FOR THE\nPEOPLE OF THE\nWORLD SHOULD\nTHE POWER GEM\nAND FIRESTAFF\nGET IN THE\nWRONG HANDS
+BY YOUR BRAVE\nDEEDS I AM MADE\nWHOLE AGAIN AND\nHARMONY IS\nRESTORED TO THE\nWORLD.
+CLOCKWISE
+HISSSSA\nLIZAR OF MAKAN\n
+LIZAR OF MAKAN
+GOTHMOG\n\n
+I HAVE GIVEN\nTHE FIRESTAFF\nMUCH POWER.\nPOWER TO DO\nAND UNDO.\nPOWER TO BREAK\nAND MEND.
+THE FIRESTAFF\nCAN CONTAIN A\nBEING OF PURE\nALIGNMENT WITH\nITS FLUXCAGE.
+NABI\nTHE PROPHET\n
+ONCE FLUXCAGED\nA BEING CAN BE\nTRANSMUTED\nBY THE POWER\nOF THE STAFF\nWHICH SHOULD\nALWAYS BE USED\nFOR BALANCE.
+WHEN IS ROCK\nNOT ROCK
+THANK YOU MY\nFRIENDS.  YOU\nHAVE BANISHED\nCHAOS AND\nREJECTED THE\nFALSE PATH OF\nUNCOMPROMISING\nORDER.
+WHAT IS UNDER\nFOOT IS SOON\nOVERHEAD
+BONLY BY LEARNING\nTHE TRUTH AND\nSEEKING THE PATH\nOF BALANCE\nDID YOU GUESS THE\nTRUE NATURE OF\nTHE FIRESTAFF.
+LIGHTER THAN\nA FEATHER
+THE SPELL\nDES EW\nWEAKENS\nNONMATERIAL\nBEINGS
+BEWARE MY\nTWISTED HUMOR\nTHE DECEIVER\nTHE SNAKE
+SMALL DETAILS\nCAN HIDE GREAT\nREWARDS
+ZOOOOOM
+SHORTCUT BACK
+THE ONLY WAY\nOUT IS ANOTHER\nWAY IN.
+FIRE\nELEMENTS
+EARTH\nELEMENTS
+AIR\nELEMENTS
+WATER\nELEMENTS
+ALTAR OF VI
+IT IS TOO BAD YOU\nDID NOT DISCOVER\nTHE TRUE SECRET\nOF THE FIRESTAFF.\nNOW THAT I HAVE\nIT I HAVE NO\nFURTHER NEED FOR\nYOU_B
+DYOUR NAMES WILL\nBE RECORDED IN\nTHE GREAT HALL\nAND REMEMBERED BY\nTHE FUTURE\nGENERATIONS YOU\nHAVE MADE\nPOSSIBLE.
+READING ROOM\n\nKEEP OUT
+NEW LIVES\nFOR\nOLD BONES
+ENLARGE\nMY\nVIEW
+COWARDS WILL\nBE HUNTED DOWN\nAND\nKILLED
+THE KEYS TO\nPASSAGE LIE\nHIDDEN DEEP.
+# CSBCode.cpp, ShowHideInventory:7491
+HEALTH
+STAMINA
+MANA
+# _ResurrectReincarnateCancel:6794
+ RESURRECTED.
+ REINCARNATED.
+# DBank::Initialize:378
+FIGHTER
+PRIEST
+WIZARD
+NORTH
+EAST
+SOUTH
+WEST
+STRENGTH
+DEXTERITY
+WISDOM
+VITALITY
+ANTI-MAGIC
+ANTI-FIRE
+GAME LOADED, READY TO PLAY.
+CAN'T MODIFY CHAOS STRIKES BACK DISK!
+THAT'S NOT THE MASTER DISK!
+CAN'T FIND SAVED GAME!
+UNABLE TO SAVE GAME!
+UNABLE TO FORMAT DISK!
+THAT'S THE CHAOS STRIKES BACK DISK!
+THAT'S A GAME SAVE DISK!
+THAT DISK IS WRITE-PROTECTED!
+THAT DISK IS UNREADABLE
+THAT'S NOT THE SAME GAME
+SAVED GAME DAMAGED!
+PUT THE GAME SAVE DISK IN ~
+PUT THE CHAOS STRIKES BACK DISK IN ~
+PUT A BLANK DISK IN ~
+SAVING GAME . . .
+LOADING GAME . . .
+FORMATTING DISK . . .
+FORMAT DISK ANYWAY?
+THERE IS NO DISK IN ~!
+LOAD SAVED GAME
+SAVE AND PLAY
+SAVE AND QUIT
+FORMAT FLOPPY
+CANCEL
+# _TAG021028:10592
+PLAY GAME
+ASCII DUMP
+# _SelectSaveGame:9880
+SELECT GAME FILE
+# Character.cpp, DrawCharacterState:1431
+LOAD
+# DescribeObject:3724
+WEIGHS
+(BURNT OUT)
+DAMAGE
+DISTANCE
+SHOOT DAMAGE
+CHARGES
+POISONED
+DEFENSE
+PIERCE RES
+STAMINA POTION
+MANA POTION
+HEALTH POTION
+STRENGTH POTION
+DEXTERITY POTION
+WISDOM POTION
+VITALITY POTION
+CURE POISON POTION
+SHIELD POTION
+POISON POTION
+RAISES INFLUENCE SKILL AND MANA
+RAISES HEALING SKILL
+RAISES DEFEND SKILL
+RAISES WIZARD SKILL
+RAISES ANTI-MAGIC
+(EMPTY)
+(ALMOST EMPTY)
+(ALMOST FULL)
+(FULL)
+PARTY FACING
+CONSUMABLE
+BROKEN
+CURSED
+# CSBlinux.cpp, post_render:2466
+Yes
+No
+Save params ?
+# CSBCode.cpp, DisplaySleepScreen:6585
+WAKE UP
+# Attack Names (extracted from graphics.dat 560, but it's binary and initializes multiple fields, it can't be read directly)
+BLOCK
+CHOP
+BLOW HORN
+FLIP
+PUNCH
+KICK
+WAR CRY
+CLIMB DOWN
+FREEZE LIFE
+HIT
+SWING
+THRUST
+JAB
+PARRY
+HACK
+BERZERK
+FIREBALL
+DISPELL
+CONFUSE
+LIGHTNING
+DISRUPT
+MELEE
+INVOKE
+SLASH
+CLEAVE
+BASH
+STUN
+SHOOT
+SPELLSHIELD
+FIRESHIELD
+FLUXCAGE
+HEAL
+CALM
+LIGHT
+WINDOW
+SPIT
+BRANDISH
+THROW
+FUSE
+STAB
+# Magic.cpp, SpellErrorMsg
+ NEEDS MORE PRACTICE WITH THIS %s SPELL
+ MUMBLES A MEANINGLESS SPELL.
+ NEEDS AN EMPTY FLASK IN HAND FOR POTION.
+# SaveGame.cpp, _DisplaySaveMenu
+READY TO SAVE GAME
+# Mouse.cpp, _HandleMouseEvents
+GAME FROZEN
+# Chinese localization and Plus controls
+Reset
+Translation...
+Original texts
+English
+French
+Simplified Chinese
+1 (default)
+Party %d,%d,%d
+Character info
+Hidden skills
+Luck %d
+Defense:
+ready hand
+action hand
+head
+body
+legs
+feet
+Question
+Warning
+Error
+Sorry
+Pause
+Forward
+Turn Right
+Turn Left
+Move right
+Move Left
+Move back
+1st char 1st attack
+2nd char 1st attack
+3rd char 1st attack
+4th char 1st attack
+1st char 2nd attack
+2nd char 2nd attack
+3rd char 2nd attack
+4th char 2nd attack
+1st char 3rd attack
+2nd char 3rd attack
+3rd char 3rd attack
+4th char 3rd attack
+1st rune
+2nd rune
+3nd rune
+4th rune
+5th rune
+6th rune
+backspace rune
+cast spell
+1st magic caster
+2nd magic caster
+3rd magic caster
+4th magic caster
+No operation
+Pass (cancel attack)
+Pick up left near
+Pick up right near
+Pick up left far
+Pick up right far
+Pick up alcove
+Door switch
+Throw Left
+Throw Right
+Movement
+Action
+Primary
+Secondary
+Keyboard
+Mouse actions
+All valid files
+All Valid Files
+All Files (*.*)
+Invalid File!
+Replace File?
+Invalid Directory!
+Invalid Directory Selected. Please make sure the directory exists.
+Save As:
+Open:
+Type a name...
+Show Hidden Files and Folders
+Open
+Save
+Select
+Cancel
+OK
+Selected File Name is longer than 256 characters.
+Error opening directory! Make sure the directory exists and you have the proper rights to access the directory.
+A file with the following filename already exists. Are you sure you want to replace the existing file?
+Selected file doesn't exist. Make sure the file you are trying to open exists and the name matches including the extension.
+Selected file either doesn't exist or is not supported. Please select a file with the following extensions...
+Text Too Long
+No keyboard shortcut !\nCheck that the csb.cfg file is available.
+THE END.
+RESTART THIS GAME
+SAVE FILE ERROR
+SELECT SAVE GAME
+SAVES ARE DISABLED
+LOAD CHAMPIONS
+SAVE CHAMPIONS
+MAKE NEW ADVENTURE
+REVERT
+UNDO
+NINJA
+NEOPHYTE
+NOVICE
+APPRENTICE
+JOURNEYMAN
+CRAFTSMAN
+ARTISAN
+ADEPT
+EXPERT
+` MASTER
+a MASTER
+b MASTER
+c MASTER
+d MASTER
+e MASTER
+ARCHMASTER
+ JUST GAINED A 
+ LEVEL!
+ HAS DIED.
+ IS POISONED.
+NO AMMUNITION
+CAN'T REACH
+NOT ENOUGH MANA
+STAMINA LEFT
+DUNGEON MASTER
+ENTER
+RESUME
+THE END
+THE CAST
+GAME OVER
+RESURRECT
+REINCARNATE
+FOOD
+WATER LEVEL
+HINT ORACLE
+DAROOU
+HALK
+WU TSE
+AZIZI
+LEIF
+ELIJA
+SYRA
+TIGGY
+TAMAL
+IAIDO
+RUYITO CHIBURI
+ZED
+GANDO
+THURFOOT
+STAMM
+LINFLAS
+WUUF
+LEYLA
+SHADOWSEEK
+MOPHUS
+CHANI
+SAYYADINA SIHAYA
+BORIS
+SONJA
+HAWK
+ALEX
+ANDER
+HISSSSA
+GOTHMOG
+NABI
+THE PROPHET
+ AND 
+% BONES
+PASS
+Key 1
+Key 2
+Sequence/timing error\nShould we quit?
+Playback error
+End Of PlaybackFile
+Recorded with\nDifferent\nGraphics File
+Recorded with\nDifferent\nCSBgraphics File
+Recorded with\nDifferent\ndungeon File
+Info
+PROJECTILE DAMAGE %d
+Missed. Too slow: %d (required:%d)
+Diamond Edge so subtract 25%% from defense --> %d\n
+Executioner so subtract 12.5%% from defense --> %d\n
+attack failed because of bad luck!
+divide by 2 because vorpal blade against material being
+Attack failed because Vorpal
+Cannot Allocate Memory
+Extended features damaged
+This dungeon asks to create a recording file.\nDo you agree ?
+Error saving global variables
+Replay Starting Random Error
+Illegal object
+Duplicated Object
+A Text Record has an illegal text index
+Help
+Insufficient Memory Allocated
+Cannot open ASCIIDUMP.TXT
+Cannot find overlay
+Incomplete Overlay Bitmap
+Overlay too big
+Cannot find config.txt
+Playback Paused
+Cannot find 'graphics.dat'
+Cannot find 'CSBgraphics.dat'
+Can't open CSBgraphics.dat
+Cannot read SaveFile\nPerhaps not Utilized
+Too many logs\nShould we delete the existing logs\nand start a new set of logs
+Too many Record files
+Decompressing playfile
+Playback Plus line did not have 5 fields
+Improper playfile format
+No memory for playfile decompression
+Cannot allocate memory for playfile expansion
+Cannot find Sound
+Sound too short
+Canceled
+ANTIVEN POTION
+N
+X
+HALL OF CHAMPIONS
+TEST YOUR STRENGTH
+NONE SHALL PASS
+YA BRO CREATES A MAGICAL SHIELD POTION
+DRINK THESE TO GAIN MAGICAL DEFENSE
+PUT THE GEM BACK...
+THIS WALL SAYS NOTHING
+STEP INSIDE TAKE A RIDE
+TO CLOSE PIT LEAVE A VALUABLE ON FLOOR
+WELCOME BACK BRAVE ADVENTURERS.
+INVOKE FUL FOR A MAGIC TORCH
+THIS FOUNTAIN ACCEPTS ONE WISH.
+CASTING VI BRO INTO A FLASK CREATES A SERUM FOR CURING POISON.
+CASTING VI INTO A FLASK CREATES A SERUM THAT HEALS WOUNDS.
+CHOOSE YOUR DOOR CHOOSE YOUR FATE
+DES VEN WILL CONJURE A POISON SPELL.
+SOME DOORS CAN BE OPENED WITH A ZO SPELL.
+YA WILL CREATE A STAMINA POTION.
+YOU MUST PAY FOR YOUR ENTRANCE.
+CAST YOUR INFLUENCE CAST YOUR MIGHT
+ONLY THE TOUCH OF THE PROPER SPELL WILL FREE THE GEM AND ONLY THE FIRESTAFF CAN POSSESS IT.
+TIME IS OF THE ESSENCE
+THE SPELL OH VEN CAST A CLOUD OF POISON.
+VI ALTAR OF REBIRTH
+FIREBALL\nFUL IR.\nFIRE SHIELD\nFUL BRO NETA.
+LIGHT OH IR RA.\nDARKNESS DES IR SAR.
+PREPARE TO MEET YOUR DOOM
+DONT LET A CLOSED DOOR STOP YOU
+DANGER\nENTER WITH CAUTION
+NOTES SCROLLS FORMULAS SPELLS
+FOUR POTIONS FOR BOOSTING SKILLS\nFUL BRO KU OH BRO ROS YA BRO DAIN YA BRO NETA
+THIS IS MY PRISONER. LET HIM SUFFER.
+THE SPELL YA BRO ROS LEAVES A TRAIL OF MAGIC FOOTPRINTS.
+YOU WILL REGRET THAT.
+TREASURE STORES
+CREATURE CAVERN
+LIGHTNING BOLT\nOH KATH RA.
+THE SPELL OH EW RA BESTOWS MAGIC VISION.
+SHIELD POTION\nYA BRO.\nMAGIC SHIELD\nYA IR.
+MANA POTION\nZO BRO RA CREATES A PURE MANA POTION.
+INVISIBILITY\nOH EW SAR
+ROOM OF THE GEM
+THE RIDDLE ROOM
+HARD AS ROCKS BLUE AS SKY TWINKLE IN WOMANS EYE
+I ARCH YET HAVE NO BACK
+I AM ALL I AM NONE
+A GOLDEN HEAD AND TAIL BUT NO BODY
+NEITHER CHAOS NOR ORDER IS TRULY BALANCED
+THE GRAVE OF KING MILIAS THE GOLDEN WHO EVEN
+IN DEATH THIRSTS FOR BULLION.
+THE GRAVE OF KING FILIUS EXPLORER OF COMBINATIONS
+BALANCE IS THE ULTIMATE GOOD
+STEP RIGHT UP GOING DOWN...
+THE FIRESTAFF CAN RESTORE BALANCE OR DESTROY IT.
+IF YOU WANT TO STAY ALIVE YOU BETTER TURN AND RUN
+THE POWER GEM IS SEALED IN THE MOUNTAIN BY A STRANGE MAGICAL FORCE.
+I DONT LIKE TO BE IGNORED
+THE TOMB OF THE FIRESTAFF
+SUNDRY SUPPLIES
+ZOKATHRA MIGHT CREATE A PLASMA THAT COULD BURN THROUGH THE AMALGAM ENCASING THE GEM.
+CHAMBERS OF THE GUARDIAN
+I FEAR FOR THE PEOPLE OF THE WORLD SHOULD THE POWER GEM AND FIRESTAFF GET IN THE WRONG HANDS
+CBY YOUR BRAVE\nDEEDS I AM MADE\nWHOLE AGAIN AND\nHARMONY IS\nRESTORED TO THE\nWORLD.
+CBY YOUR BRAVE DEEDS I AM MADE WHOLE AGAIN AND HARMONY IS RESTORED TO THE WORLD.
+BY YOUR BRAVE DEEDS I AM MADE WHOLE AGAIN AND HARMONY IS RESTORED TO THE WORLD.
+I HAVE GIVEN THE FIRESTAFF MUCH POWER. POWER TO DO AND UNDO. POWER TO BREAK AND MEND.
+THE FIRESTAFF CAN CONTAIN A BEING OF PURE ALIGNMENT WITH ITS FLUXCAGE.
+ONCE FLUXCAGED A BEING CAN BE TRANSMUTED BY THE POWER OF THE STAFF WHICH SHOULD ALWAYS BE USED FOR BALANCE.
+WHEN IS ROCK NOT ROCK
+ATHANK YOU MY\nFRIENDS.  YOU\nHAVE BANISHED\nCHAOS AND\nREJECTED THE\nFALSE PATH OF\nUNCOMPROMISING\nORDER.
+ATHANK YOU MY FRIENDS.  YOU HAVE BANISHED CHAOS AND REJECTED THE FALSE PATH OF UNCOMPROMISING ORDER.
+THANK YOU MY FRIENDS.  YOU HAVE BANISHED CHAOS AND REJECTED THE FALSE PATH OF UNCOMPROMISING ORDER.
+WHAT IS UNDER FOOT IS SOON OVERHEAD
+BONLY BY LEARNING THE TRUTH AND SEEKING THE PATH OF BALANCE DID YOU GUESS THE TRUE NATURE OF THE FIRESTAFF.
+ONLY BY LEARNING THE TRUTH AND SEEKING THE PATH OF BALANCE DID YOU GUESS THE TRUE NATURE OF THE FIRESTAFF.
+LIGHTER THAN A FEATHER
+THE SPELL DES EW WEAKENS NONMATERIAL BEINGS
+BEWARE MY TWISTED HUMOR THE DECEIVER THE SNAKE
+SMALL DETAILS CAN HIDE GREAT REWARDS
+THE ONLY WAY OUT IS ANOTHER WAY IN.
+FIRE ELEMENTS
+EARTH ELEMENTS
+AIR ELEMENTS
+WATER ELEMENTS
+IT IS TOO BAD YOU\nDID NOT DISCOVER\nTHE TRUE SECRET\nOF THE FIRESTAFF.\nNOW THAT I HAVE\nIT I HAVE NO\nFURTHER NEED FOR\nYOU!
+IT IS TOO BAD YOU DID NOT DISCOVER THE TRUE SECRET OF THE FIRESTAFF. NOW THAT I HAVE IT I HAVE NO FURTHER NEED FOR YOU!
+DYOUR NAMES WILL BE RECORDED IN THE GREAT HALL AND REMEMBERED BY THE FUTURE GENERATIONS YOU HAVE MADE POSSIBLE.
+YOUR NAMES WILL BE RECORDED IN THE GREAT HALL AND REMEMBERED BY THE FUTURE GENERATIONS YOU HAVE MADE POSSIBLE.
+READING ROOM\nKEEP OUT
+NEW LIVES FOR OLD BONES
+ENLARGE MY VIEW
+COWARDS WILL BE HUNTED DOWN AND KILLED
+THE KEYS TO PASSAGE LIE HIDDEN DEEP.
+Map
+Statistics
+The rules of CSBwin 17.6, so that a recording replays there too:\nno fountain drinking, no weapons recharged in the Vi altar,\nSHOOT experience as in graphics.dat, Launchers power 1,\nmonsters not vulnerable on attack.
+Numbers
+Health
+Stamina
+Load
+Torso
+Head
+Feet
+Legs
+Ready hand
+Action hand
+ (starving)
+ (parched)
+ carried
+, 
+ with 
+UNARMED
+Other
+Swing
+Thrust
+Club
+Parry
+Steal
+Fight
+Throw
+THROW BY HAND
+Shoot
+Identify
+Heal
+Influence
+Defend
+Fire
+Air
+Earth
+Lo Master
+Um Master
+On Master
+Ee Master
+Pal Master
+Mon Master
+ranks
+On successful casts
+On failed casts
+On meaningless spells
+On cleared runes
+Success rate
+All spells
+CASTS
+casts
+mana
+Successful casts
+Cast rate
+Wasted casts
+Successful mana
+Mana rate
+Wasted mana
+(no spell)
+(no runes)
+Power rune only
+Shield action
+Heal action
+Spells from items
+Mana potion
+Strength
+Dexterity
+Cure poison
+Shield
+Fire shield
+Shield party
+Darkness
+Torch
+Light
+Open door
+Footprints
+See-through-walls
+Invisibility
+Poison potion
+Poison bolt
+Poison cloud
+Weaken nonmaterial
+Fireball
+Lightning
+Zokathra
+How much of the dungeon the party found
+What the party found, of all the dungeon holds: the levels not visited yet count too.
+What the party found on this level, of all the level holds.
+How the party played
+%s: play style
+What they trained here
+ The whole dungeon: the levels not visited yet count too.
+ This level only.
+Eight rates from 0 to 100%. Bigger is better, apart from Melee share and Potion healing, which show a way of playing.
+Explored
+Switches
+Melee share
+Casts worked
+Blows avoided
+Defences
+Potion healing
+Mana regen
+Food & water
+Hits ÷ Attacks, as on the Combat tab: the part of the attacks aimed at a monster (blows, missiles and Fuse) that hit it.
+Melee ÷ Damage dealt: the part of the damage dealt with blows at close range, by weapons or bare hands. The rest was dealt by throws, shots and spells. A way of playing, not a score.
+Successful ÷ (Successful + Failed), from the Magic tab's Casts: the part of the real spells cast that worked. Failed: the champion needed more practice, or had no empty flask for a potion. Meaningless casts (runes that form no spell) are left out: a wrong rune is no failure of skill. Spells from staffs and wands are not among them.
+The part of the Monster attacks received that did no damage: Dodged, Lucky, Too weak and Blocked, as on the Survival tab. A theft and a monster's missile or spell are not among the attacks.
+The part of the harm the defences stopped: Damage reduced ÷ (Damage taken + Damage reduced), as on the Survival tab. Damage taken also holds harm no defence touches, such as poison, starvation and falls, which keeps this rate low.
+Potions ÷ Healed: the part of the hit points won back that came from potions; the rest came from regeneration and the heal action. A way of playing, not a score.
+The part of the mana regeneration the champions actually got: Regeneration ÷ (Regeneration + Regeneration lost), as on the Magic tab. Regeneration is lost while a champion's mana is full: spend mana before it fills up to use it.
+The part of the food and water not wasted: (Food gained + Water gained) ÷ all the food and water eaten and drunk, as on the Food & items tab. The rest is the Food and Water wasted (over full): eaten or drunk while full, it did not fit.
+Ranks per class
+Each champion's rank in each class. The edge is the best rank any champion reached; the rings carry the ranks' names.
+The experience each champion gained on this level, by class. The edge is the biggest gain.
+Where the mana went
+Each champion's mana spent, by what it bought. A champion's shape adds up to 100%, so a bigger shape is a different split, not more mana.
+Who carried what
+Each champion's share of the party's total. The dashed ring is an even share: outside it, a champion did more than their part.
+Attack
+Blows, shots and throws, by weapon: each action with the class and hidden skill it trained.
+Each time a monster attacks a champion, hit or miss, the champion gains Parry (Fighter).
+War Cry, Calm, Brandish, Blow Horn and the like: they train Influence (Priest).
+Every cast, the failed ones too, by the class it trained.
+Items and scripts of the dungeon that raise a skill.
+Mana in
+Mana out
+Casts
+Harm
+Monster attacks
+Wipes and reloads
+Food and water
+Items
+Travel
+Time
+Asleep
+Discoveries
+Doors
+Door buttons
+Formation
+Against the best
+All
+Armor
+Attribute
+Champions side by side
+Class
+Current
+Food
+From chest
+How
+Killed by
+Kinetic
+List
+Max
+Monster
+Number
+On / from
+Party best
+Party totals
+Picked up
+Picture
+Rank now
+Show
+Skill
+Slot
+Source
+Spell
+Tick
+Water
+Weight
+With
+Attributes
+Eaten and drunk
+Experience by source
+Inventory
+Key numbers
+Ranks
+Skills
+  - Map testing aids (map_debug): what they do is not recorded,\n    so no replay can follow them\n
+Go to this tick and pause there (type a number, Enter), ahead or behind; 0 goes back to the start. Empty clears a pause ahead.
+Replays a recording to its end at full speed, then records on into\nthe same file: one recording over several sessions. At the prison door.
+Dealing damage
+Melee
+Ranged
+Hit rate
+Damage per hit
+Other actions
+Friendly fire caused
+Weapons
+Weapon
+All weapons
+Tries
+Rate
+Avg
+damage
+kills
+By champions
+Everything
+Mana generated
+Regeneration
+Mana potions
+Regeneration lost (mana full)
+Mana spent
+Mana on successful casts
+Mana success rate
+Mana wasted
+Mana on failed casts
+Mana on meaningless spells
+Runes cleared
+Not cast yet
+Spells cast
+Successful
+Cast success rate
+Wasted
+Failed
+Meaningless
+Healed
+Own brews
+Brewed by others
+Found
+Healing given
+Monster attacks received
+Hits taken
+Lucky
+Too weak
+Fire and spell shields
+Shields in hand
+Shield potion
+Party shield
+Stance
+Wound penalty
+Sleep penalty
+Eaten
+Drunk
+Food wasted (over full)
+Water wasted (over full)
+Monster bumps
+Telefrags
+Telefragged
+Landings
+Climb landings
+Stair dances
+Dance moves
+Strict stair dances
+Strict dance moves
+Formation changes
+Swapped places
+To an empty place
+Put back in place
+Swapped aside
+Time (ticks)
+Asleep (ticks)
+Doors bashed open
+Smashed
+Shot open
+By spell
+Opened with Zo
+Opened with button
+Closed with button
+Chests opened
+Scrolls read
+Wall texts read
+Champions seen
+Champions viewed
+By doors
+Into pits
+Other causes
+Monsters killed
+Landed on
+Experience gained
+Ranks gained
+Biggest hit
+Biggest spell hit
+Biggest spell in all
+Most kills at once
+Kills without a scratch
+Biggest hit taken
+Biggest spell hit taken
+Closest call
+Biggest heal
+Most mana on one spell
+Biggest experience gain
+Heaviest load
+Longest fall
+Longest teleport chain
+Longest sleep
+Most poison at once
+Longest poisoned
+Most poisonings in a row
+Most wounds at once
+Most wounds from one blow
+Poison doses suffered
+Wounds suffered
+Most poison doses at once
+Most poison per 36 ticks
+Biggest melee hit
+Biggest ranged hit
+Longest stair dance
+Longest strict stair dance
+Neophyte
+Novice
+SPELL DAMAGE
+%s's %s skill reached %s!
+%s needs more %s practice to cast this spell.
+%s's rune combination does not form a spell.
+%s needs to hold an empty flask to brew a potion.
+THAT IS A DIFFICULT SPELL.  STUDY IT.
+THE SPELL FIZZLES.
+THE SPELL FIZZLES AND DIES.
+THIS SPELL IS TOO DIFFICULT.
+% NEEDS MORE PRACTICE WITH THIS SPELL.
+THIS SPELL REQUIRES A COMPONENT.
+Apprentice
+Journeyman
+Craftsman
+Artisan
+Adept
+Expert
+Master 1
+Master 2
+Master 3
+Master 4
+Master 5
+Master 6
+Archmaster
+Swing (hidden fighter skill)
+Thrust (hidden fighter skill)
+Club (hidden fighter skill)
+Parry (hidden fighter skill)
+Steal (hidden ninja skill)
+Fight (hidden ninja skill)
+Throw (hidden ninja skill)
+Shoot (hidden ninja skill)
+Identify (hidden priest skill)
+Heal (hidden priest skill)
+Influence (hidden priest skill)
+Defend (hidden priest skill)
+Fire (hidden wizard skill)
+Air (hidden wizard skill)
+Earth (hidden wizard skill)
+Water (hidden wizard skill)
+Hits ÷ Attacks.
+The part of Monsters killed that the champions killed. The rest were crushed by doors, fell into pits, were telefragged, landed on or died some other way.
+Damage ÷ Hits, as Damage per hit on the Combat page. The spells a weapon or staff casts (FIREBALL, INVOKE...) are in it: a fireball that hurts a whole group is one hit with all of its damage, so they raise it. Open the weapon for each option's own.
+Blows, missiles and the spells the weapon or staff casts. With the Damage of the Spells table it adds up to Damage dealt.
+Damage this champion's missiles, spells and poison clouds did to the own party. Not part of Damage dealt.
+Blows, missiles and Fuse aimed at a monster. Other actions are not counted here, but are in the Weapons table's Tries.
+Blows and missiles, and the actions that cannot hit (War Cry, Calm...). The Combat page's Attacks leaves those out; its Other actions counts them.
+Hits out of the tries that can hit; actions that cannot hit are left out. A rate cannot be shared out: sorted by it, the Who bar splits Tries, and its hovertext has each champion's rate.
+CAN'T FIND SAVED GAME
+Overview
+Combat
+Magic
+Survival
+Food & items
+Exploration
+Monsters
+Experience
+Records
+Profile
+Champions
+Party
+Whole run
+Fighter experience
+Ninja experience
+Priest experience
+Wizard experience
+best: 
+XP gained
+the hidden skills under each class
+click a line to fold it
+wounded
+Per level
+Lv
+Export as HTML...
+No statistics yet.
+No attacks.
+No spells cast.
+None.
+Nobody died.
+Nothing eaten or drunk.
+No items picked up or used in walls.
+No monsters killed.
+No new rank yet.
+No champion in the party.
+Carries nothing.
+On the cursor:
+nothing
+none
+Depth
+Level
+The party
+Share
+Share of party
+Who: Experience
+Who
+When
+Where
+Value
+Total
+Name
+Item
+Count
+Damage
+Attacks
+Hits
+Misses
+Kills
+Deaths
+Resurrected
+Party wiped out
+Reloads
+Damage taken
+Damage dealt
+Damage reduced
+Healing
+Wounds
+Poison
+Poisoned
+Dodged
+Blocked
+Resistance
+Protection
+Armour
+Wisdom
+Vitality
+Food gained
+Water gained
+Potions
+Potions drunk
+Potions brewed
+Items picked up
+Used in walls
+Steps
+Tiles walked
+Tiles explored
+Explored rate
+Teleports
+Turns
+Arrivals
+Wall bumps
+Stair changes
+Pit falls
+Pit climbs
+Rank
+Mana
+Spells
+Fighter
+Ninja
+Priest
+Wizard
+Completion, level by level
+Each cell: what the party found on that level, of all the level holds. Under half in orange. Click a level to pick it.
+The statistics could not be written to
+The statistics were written to
+The file holds every page and level and opens in any web browser.
+Replay
+Record
+Recording
+REC
+Continue recording
+Continue recording...
+Resume
+Paused
+Pause the replay (Space)
+Resume the replay (Space)
+Stop replay, play on from here
+Replay ended at tick %d: you play on from here
+Replay ended
+Go back
+Back in the replay:
+back to %d
+pause at %d
+pause at
+Faster (+)
+Slower (-)
+tick
+Back %d ticks (Down)
+Back %d ticks (Left)
+Back %d ticks (Page Down)
+Fast forward %d ticks (Up)
+Fast forward %d ticks (Right)
+Fast forward %d ticks (Page Up)
+(fewer sounds)
+(no sounds)
+Cannot read that recording.
+Cannot write to that recording.
+Records this game from here into a RecordNNNNN.log in the logs folder.
+Recording into a RecordNNNNN.log in the logs folder. Choose again to stop.
+Recording starts at the prison door of the next game, or when a saved game is loaded.
+Records the next game, from its prison door or when a saved game is loaded.
+A recording is being written: choose Record to stop it first.
+Not while a replay runs.
+A replay plays by the rules it was recorded with.
+The rules stay as they were when the recording started.
+Switch to the CSBwin 17.6 rules (Nostalgia Mode)?
+Turn the map testing aids off until CSB starts again?
+Switch to the CSBwin 17.6 rules (Nostalgia Mode)\nand turn the map testing aids off until CSB starts again?
+The replay opens again %d ticks before the tick it ended at (%d)
+Going back uses a snapshot taken every %d ticks: %d so far, %.1f MB
+This recording will replay only in this version of CSB,\nnot in CSBwin 17.6:\n
+You have played %d ticks since the replay ended.\nGoing back discards them.
+Hide these buttons until the next replay
+FOLLOW
+PLEASE CHOOSE A\nSAVE GAME SLOT
+CSBGAME
+CSBGAME2
+CSBGAME3
+CSBGAME4
+FOL
+VISION
+VIS
+FOG
+EXPLORED
+EXPL
+ALL
+TINT
+WALKED
+SPOILERS
+SPOIL
+SEEN
+LEARNED
+LRND
+SHOW
+EXPORT
+LEVEL
+LEVELS
+THIS LEVEL
+VISITED
+PICK
+REPLACE
+NOT VISITED
+HIDDEN
+SHOWN
+FLOOR DECORATIONS
+WALL DECORATIONS
+WALL WRITING
+WEAPONS
+ARMOUR
+POTIONS
+SCROLLS
+CHESTS
+KEYS
+OTHER ITEMS
+MONSTERS
+MECHANISMS
+PARTY
+SEARCH
+MAP
+LEGEND
+A random share of Vitality, part of every champion's protection: some even without armour.
+A wounded part of the body is less well protected (below 0).
+Actions that cannot hit: War Cry, Calm, Brandish, Blow Horn, Confuse, shields and the like. Not part of Attacks.
+Against blows, missiles, fire and walls: the lines below make up the champion's protection on the parts of the body hit, and each gets its share. Protection takes off at most 77% of a hit.
+Against psychic attacks.
+All hit points lost, whatever took them: monster attacks, their missiles and spells, friendly fire, poison and poison clouds, traps, pits, walls run into, closing doors, starvation, exhaustion and harmful potions. Survival lists each cause.
+All the doses of poison a champion took in the run (or on the level): each new dose counts once.
+All the parts of the body wounded that were whole before, added up over the run (or the level).
+Another champion's portrait dropped on the champion, who went to the place it came from. The other side of a swap: for the party the same count as Swapped places. Not part of Formation changes.
+Anti-fire against fire, anti-magic against magic, counted from a champion with none: each point takes 1/128 of the roll off, even while a low resistance still leaves more than the roll. Always 0 in games recorded with CSBwin 9.8 to 12.5 or before 9.6: they ignored resistance, as on the Atari.
+Armour worn on the parts of the body hit.
+Attacks that did damage.
+Best: the highest rank now in this class. Champions who share it are all named.
+Blows of monsters at this champion, whatever came of them. A theft and a monster's missile or spell are not among them.
+Broken by a spell, a fireball or the like.
+Broken by a thrown item or a shot.
+Broken with a blow.
+Casts of a real spell that failed: the champion needed more practice, or cast a potion with no empty flask in hand.
+Casts of the spell, the wasted ones included.
+Casts that bought nothing. On a spell's line they failed: the champion needed more practice. On a (no spell) line the runes formed no spell. The Wasted casts of All spells is Wasted under Spells cast in Numbers.
+Casts that bought nothing: failed or meaningless. The Wasted casts of All spells in the Spells table.
+Casts that worked.
+Casts whose runes form no spell: the champion mumbles a meaningless spell.
+Champion portraits in mirrors seen face to face; each mirror once.
+Click a header to sort the records within each group; a click on Record puts them back in their order.
+Climbs down a rope into a pit, unhurt. Not part of Pit falls.
+Climbs down a rope that ended on a square with monsters: the whole group dies at once. The monsters are on the Monsters tab.
+Closed doors a Zo spell opened; the door stays whole. Not part of Doors bashed open.
+Clouds nobody is known to have made, traps, other monsters.
+Damage of blows and missiles ÷ Hits. Spells are not in it.
+Damage of the spells entered as runes. The spells of staffs, wands and weapons count with their item in the Weapons table, so Spells from items has mana but no damage. With the Damage of the Weapons table it adds up to Damage dealt.
+Damage the defences took off every hit, monster or not, counted from what the champion would have taken with no defence at all: with no protection a hit does about twice its roll, and with no resistance a fire or magic hit a third more. The lines below add up to it, but for rounding.
+Door buttons pressed while the door was closed.
+Door buttons pressed while the door was open.
+Doors the champion broke: the lines below add up to it.
+Drinks, the fountain included.
+Each pit of a chain counts. Climbing down a rope is a Pit climb.
+Each teleporter of a chain counts.
+Each time the party came onto a level, by stairs, a teleporter, a pit or any other way. The level the party started on is no arrival.
+Each time the party went up or down stairs, by a step or a turn on the stairs. Counted on the level it left.
+Every cast: successful, failed and meaningless. Spells from staffs and wands are not among them.
+Every monster killed, whatever the cause. The lines below add up to it.
+Experience as the game added it: with the level's multiplier, the bonus in combat and the dungeon's own rules.
+Falls down a pit that ended on a square with monsters: the whole group dies at once. The monsters are on the Monsters tab.
+Food that did not fit because the champion was full. Not part of Food gained.
+Food that went into the champion, in the game's own units: a full stomach holds 2,048.
+Game ticks the party slept. Part of Time.
+Game ticks the party spent, on the level it was on, sleep included.
+HP healed by potions this champion brewed, whoever drank them.
+Hit points the HEAL action of an item gave, for the mana it took.
+Hit points won back. The lines below add up to it.
+Items a wall took: keys in locks, coins and gems in slots.
+Items eaten.
+Items taken from the dungeon into the hand, each only the first time.
+Kills by the champions. Monsters killed by doors, falls, telefrags and landings are on the Monsters tab.
+Mana regeneration would have given had the champion's mana not been full: all of it at or above the maximum, the part over the maximum when nearly full. Spend mana before it fills up to use it. Full mana also spends no stamina on regenerating. Not part of Mana generated.
+Mana that bought nothing: runes of spells that failed or formed no spell, and runes cleared. The Wasted mana of All spells in the Spells table. On one level the two can differ: here runes count where they were entered, the table counts a spell where it was cast.
+Mirrors clicked to look at the champion; each mirror once.
+Monsters a closing door crushed.
+Monsters killed by one blow, one explosion or one tick of a cloud.
+Monsters killed by their own fall into a pit.
+Moves that ran into a wall, a closed door or a solid false wall.
+Moves that were stopped by a monster on the next square.
+Moves the party made to another square, stairs included. Falls and teleports are no steps.
+On successful casts ÷ (On successful casts + Wasted): the part of the mana that bought a spell that worked, of all the mana whose runes came to an end. Not cast yet is left out: those runes may still work. Not one of the lines that add up to Mana spent. It can differ from the casts' Success rate both ways: a failed cast at a high power wastes more mana than a weak one; cleared runes waste mana but are no cast; a potion spell cast with no empty flask fails but keeps its runes for the next try, a wasted cast but no wasted mana; and staffs, wands and the shield and heal actions are successful mana but no casts. The MANA Rate of All spells in the Spells table. On one level the two can differ: here runes count where they were entered, the table counts a spell where it was cast.
+Parts of the body wounded that were whole before; a part wounded again does not count.
+Pits fallen through one after the other.
+Potions another champion brewed.
+Potions drunk: the potions are part of Drunk. A Water Flask or a waterskin is water and no potion.
+Potions no champion brewed: found in the dungeon, or brewed before the statistics began.
+Potions the champion brewed and drank.
+Potions this champion made: each spell that filled an empty flask, counted on the level of the cast.
+Runes entered and never cast: cleared, replaced by a new incantation, or lost when the caster died. The game gives no mana back. A line of its own in the Spells table.
+Runes entered and waiting in an incantation, on the level they were entered on.
+Runes of spells that worked, staffs and wands, the shield and heal actions.
+Runes of spells the champion needed more practice for.
+Runes that form no spell: the champion mumbles a meaningless spell.
+Runs of stair changes that never left the stairs: any step off them ends one, and the next stair change begins a new one. So one stair dance can hold several of these, or none.
+Scrolls read, each the first time it is opened.
+Sleep halves protection (below 0).
+Spent as each rune is entered, on the level it is entered on, whatever becomes of the spell; staffs, wands and the shield and heal actions as they are used. The lines below add up to it, Success rate aside.
+Squares explored ÷ all the squares that are not wall, a false wall included, explored as in Tiles explored. For the whole run the levels not visited yet count too. Squares no party can get to count as well, so even a run that sees everything stays a little under 100%.
+Successful ÷ All: the part of the casts that worked. A rate cannot be shared out: sorted by it, the Who bar splits All, and its hovertext has each champion's rate.
+Successful ÷ All: the part of the mana that bought a spell that worked. It can differ from the casts' Rate both ways: a failed cast at a high power wastes more mana than a weak one, and a potion spell cast with no empty flask fails but keeps its runes for the next try (a wasted cast, no wasted mana). The Runes cleared line has no rate: it is no cast. The MANA Rate of All spells is Success rate under Mana spent in Numbers. A rate cannot be shared out: sorted by it, the Who bar splits All, and its hovertext has each champion's rate.
+Successful ÷ Spells cast: the part of the casts that worked. The CASTS Rate of All spells in the Spells table.
+Teleporters passed one after the other without the party taking a step.
+Teleports that ended on a square with monsters: the whole group dies at once. The monsters are on the Monsters tab.
+The blow landed, but resistance, shield spells, protection or wisdom left no damage.
+The casts that worked.
+The champion was quick enough to get out of the way. Never while the party sleeps.
+The champion's Luck turned the blow aside. Never while the party sleeps.
+The champion's last action: some raise protection for a moment, others lower it (below 0).
+The champion's own shield, from a Ya potion.
+The champion's portrait dropped on an empty place. Part of Formation changes.
+The champion's portrait dropped on another champion: the two traded places. Part of Formation changes.
+The champion's portrait picked up and dropped where it was: nothing changed. Not part of Formation changes.
+The different chests opened; each counts once.
+The different squares the party stood on; each counts once.
+The fewest hit points left after taking damage and living.
+The mana of the casts that worked.
+The mana of the runes of one spell that worked.
+The mana of the runes, the wasted casts' included. For the whole run, the MANA All of All spells is Mana spent without Not cast yet.
+The mana of the wasted casts, and on the Runes cleared line the mana of runes never cast. The Wasted mana of All spells is Mana wasted in Numbers.
+The monster's attack was too weak to get past the champion's skill at parrying.
+The most HP a champion's poison could take at one poison tick (every 36 ticks), all doses added up.
+The most damage a blow at close range, with a weapon or an empty hand, did to one monster.
+The most damage a blow, a thrown item or a shot did to one monster.
+The most damage a thrown item or a shot did to one monster.
+The most damage one monster attack did, after armour.
+The most damage one monster spell or missile did.
+The most damage one monster took from one spell.
+The most damage one spell did to a whole group.
+The most dance moves in one stair dance that never left the stairs.
+The most dance moves in one stair dance; a step to a square next to the stairs and back keeps it going.
+The most doses of poison working on a champion at the same time.
+The most experience one action, spell or monster attack gave in one skill.
+The most hit points one potion, one heal action or one tick of regeneration gave.
+The most kills in a row with no damage taken in between.
+The most new doses of poison taken within one stretch of being poisoned.
+The most parts of the body one blow, missile or explosion newly wounded.
+The most poison working on a champion at one time, all doses added up; it is the number of poison ticks still to come.
+The most weight carried, and the share of what the champion could carry.
+The most wounded parts of the body of one champion at the same time.
+The party came down a pit onto their square: the whole group dies at once.
+The party shield spell.
+The party was teleported onto their square: the whole group dies at once.
+The party's Fire shield against fire, its Spellshield against magic.
+The squares the map shows as explored that are not solid wall. A false wall that is always passable counts once the party finds it out: walks through it or clicks it and hits no wall. One a switch opens and closes counts once seen open; seen only closed it is a wall, as stone.
+The stair changes in the stair dances after the first, which only brought the party onto the stairs.
+The turns on the stairs in the strict stair dances, after the stair change that brought the party onto them.
+The wall texts the map knows as read.
+Ticks of the longest sleep without waking.
+Ticks of the longest time a champion stayed poisoned without a break, with the poison damage taken in it. Death or a cure ends it.
+Times a saved game of this run was loaded again, after a wipe or to try something once more.
+Times every champion was dead at once and the game was over.
+Times poisoned: each new dose of poison counts once, not each tick of it.
+Times the player moved the champion to another place in the party's formation, by dragging their portrait. Swapped aside is apart; turning the party, recruiting and resurrection are none.
+Times this champion was brought back from the dead.
+Turns left or right on a square. A turn on stairs takes the stairs, so it is a Step.
+Two stair changes or more one after the other, with no step away from the stairs between them; fights and spells in between are part of the dance. A step to a square next to the stairs and back keeps it going. Counted on the level it began on.
+Water that did not fit because the champion was full. Not part of Water gained.
+Water that went into the champion, in the game's own units: a champion holds 2,048, a drink from a fountain gives 1,600.
+The part of the champion's mana spent on attack spells that worked: Fireball, Lightning, Poison bolt, Poison cloud, Weaken nonmaterial and Zokathra.
+The part of the champion's mana spent on brewing potions that worked: Health, Stamina, Mana, Strength, Dexterity, Wisdom, Vitality, Cure poison, Shield and Poison potions.
+The part of the champion's mana spent on Torch, Light and Darkness that worked.
+The part of the champion's mana spent on Shield party and Fire shield that worked, and on the shield action of staffs and wands.
+The part of the champion's mana spent on everything else that worked: Open door, Footprints, See-through-walls, Invisibility, the spells of staffs and wands, the heal action, and any spell not named here.
+The part of the champion's mana that bought nothing, the Mana wasted on the Magic tab: runes of spells that failed or formed no spell, and runes cleared.
+The champion's Damage dealt ÷ the party's: their part of all the damage the champions did to monsters.
+The champion's Kills ÷ the party's. Monsters killed by doors, falls, telefrags and landings are no champion's kills and are left out.
+The champion's Hits taken ÷ the party's: their part of the monster attacks that did damage. It shows who stood in front.
+The champion's Mana spent ÷ the party's.
+The champion's Potions brewed ÷ the party's.
+The champion's Experience gained ÷ the party's.
+Squares explored ÷ all the squares of the dungeon that are not wall, a false wall included. A false wall that is always passable counts once the party finds it out: walks through it or clicks it and hits no wall. One a switch opens and closes counts once seen open; seen only closed it is a wall, as stone. Squares no party can get to count too, so even a run that sees everything stays a little under 100%.
+Items picked up ÷ all the items: the ones picked up plus the ones still lying on floors, in alcoves and in chests. An item a monster drops joins them. A champion's gear in a mirror is not among them, nor what a monster still carries.
+Monsters killed ÷ all the monsters: the ones killed, by any cause, plus the ones still alive. A monster a generator spawns joins them.
+Doors opened ÷ all the doors. A door counts as opened once the party has seen it open or broken, or while it stands open.
+Switches used ÷ all the switches: the buttons, levers, locks, slots and the like on walls that do something. A switch counts as used once the party has worked it.
+All the champions together; for a record, the best of them.
+All the champions together.
+When the champion died; empty in a game saved before the statistics kept it.
+Times the item was drunk; the fountain counts as a drink.
+Included in Picked up: the ones taken out of a chest.
+Every kill, whatever the cause.
+Sorts by the rank reached.
+What gave the experience that made the rank: an action, a spell, or a monster attacking the champion (Parry).
+When the rank came: newest first.
+The poison still to tick, all doses added up. A dose of strength v hurts max(1, v / 64) HP every 36 ticks and gets weaker by 1 each time; a Cure Poison removes every dose.
+The weapon's own strength in a blow. Blank for what shoots: see its hovertext.
+Kinetic energy: how far and how hard it flies when thrown, or what a bow or sling adds to a shot.
+The armor's strength. Its sharp resistance is in its hovertext.
+No profile for this level.
+No champion in the party when the page was written.
+All sources
+All items
+All monsters
+Damage reduced by source
+Damage taken by source
+Click a line to fold it
+The champions as they were when the page was written.
+Carrying & moving
+Magic & healing
+Poison & wounds
+Dealt
+Exp
+Monster attack
+Reduced
+Taken
+Walls
+Backpack
+Pouch
+Quiver
+hand
+Neck
+never died
+none yet
+one row from each topic
+onto monsters
+the best of the run
+hover a value for when
+no rank
+empty
+contents
+On the cursor
+Kinetic energy
+sharp resistance
+shoot damage
+The whole dungeon: the levels not visited yet count too.
+This level only.
+The Fighter experience the champion gained on this level, as on the Experience tab.
+The Ninja experience the champion gained on this level, as on the Experience tab.
+The Priest experience the champion gained on this level, as on the Experience tab.
+The Wizard experience the champion gained on this level, as on the Experience tab.
+The champion's Fighter rank now, as on the Experience tab: the rank they joined with, raised by each rank gained since.
+The champion's Ninja rank now, as on the Experience tab: the rank they joined with, raised by each rank gained since.
+The champion's Priest rank now, as on the Experience tab: the rank they joined with, raised by each rank gained since.
+The champion's Wizard rank now, as on the Experience tab: the rank they joined with, raised by each rank gained since.
+MAGICAL BOX (BLUE)
+MAGICAL BOX (GREEN)
+ON YA POTION
+Scorpion
+Slime Devil
+Giggler
+Flying Eye
+Pain Rat
+Ruster
+Screamer
+Rock Pile
+Rive
+Stone Golem
+Mummy
+Black Flame
+Skeleton
+Couatl
+Vexirk
+Worm
+Trolin
+Wasp
+Deth Knight
+Zytaz
+Water Elemental
+Oitu
+Demon
+Lord Chaos
+Dragon
+Lord Order
+Grey Lord
+Food +%d
+Water +%d
+Water +%d per gulp
+Water +%d/gulp
+Holds %d item
+Holds %d items
+ with contents
+ charge
+ charges
+ gulp left
+ gulps left
+burnt out
+no charges
+%d%% of the way to the next rank
+Show %s on its own
+Click: go to tick %s in the replay and pause there
+ experience gained
+ xp
+ mana
+ of 
+ by champions
+kinetic energy

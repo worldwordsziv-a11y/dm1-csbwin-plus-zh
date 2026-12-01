@@ -1,0 +1,408 @@
+// HeroStatsProfileDraw.cpp : the Statistics window's Profile tab, drawn with Dear ImGui from
+// HeroStatsProfile. Nothing here counts anything.
+#include "stdafx.h"
+
+#include <cfloat>
+#include <cmath>
+#include <sstream>
+#include <string>
+#include <vector>
+#include "imgui.h"
+#include "HeroStatsDrawColours.h"
+#include "HeroStatsProfile.h"
+#include "HeroStatsProfileDraw.h"
+
+extern const char *TranslateLanguage(const char *text);
+
+namespace
+{
+
+const ImU32 PARTY_SHAPE_RGB = 0x7fa6e6;  // the party's shape, as in the mockup
+const ImU32 LOW_RGB = 0xe0a35c;          // a share under half: the text
+const ImU32 GRID_RGB = 0x3a3d46;
+const ImU32 EVEN_RGB = 0x9aa0ad;
+const float CARD_GAP = 14;
+const float CARD_PADDING = 14;
+const float NARROWEST_CARD = 420;
+const float STAR_BOX = 300;   // the height a star takes in its card
+const float PI = 3.14159265f;
+
+std::string LocalizedAxisDetail(std::string detail)
+{
+  for (const char *phrase : {" experience gained", " xp", " mana", " of ", " by champions"})
+  {
+    const auto at = detail.find(phrase);
+    if (at != std::string::npos) detail.replace(at, std::char_traits<char>::length(phrase), TranslateLanguage(phrase));
+  }
+  return detail;
+}
+
+ImU32 ShapeRgb(const std::vector<HeroStatsColumn> &columns, HeroStatsChampion who)
+{
+  if (who == HERO_STATS_PARTY) return PARTY_SHAPE_RGB;
+  size_t c = 0;
+  while (c < columns.size() && columns[c].id != who) c++;
+  return ChampionRgb(c);
+}
+
+std::string NameOf(const std::vector<HeroStatsColumn> &columns, HeroStatsChampion who)
+{
+  if (who == HERO_STATS_PARTY) return "Party";
+  for (size_t c = 0; c < columns.size(); c++)
+    if (columns[c].id == who) return TranslateLanguage(columns[c].name.c_str());
+  return "?";
+}
+
+// How far out a value lies, 0 at the centre and 1 at the edge; an undefined value at the centre
+float Reach(const HeroStatsStar &star, double value)
+{
+  if (value < 0 || star.outer <= star.centre) return 0;
+  double reach = (value - star.centre) / (star.outer - star.centre);
+  return (float)(reach < 0 ? 0 : reach > 1 ? 1 : reach);
+}
+
+ImVec2 PointAt(ImVec2 centre, float radius, int axis, int axisCount, float reach)
+{
+  float angle = -PI / 2 + 2 * PI * axis / axisCount;
+  return ImVec2(centre.x + radius * reach * cosf(angle), centre.y + radius * reach * sinf(angle));
+}
+
+void Polygon(ImDrawList *drawList, ImVec2 centre, float radius, int axisCount, float reach, ImU32 colour, float thickness)
+{
+  std::vector<ImVec2> points;
+  for (int a = 0; a < axisCount; a++) points.push_back(PointAt(centre, radius, a, axisCount, reach));
+  drawList->AddPolyline(points.data(), (int)points.size(), colour, ImDrawFlags_Closed, thickness);
+}
+
+void DashedPolygon(ImDrawList *drawList, ImVec2 centre, float radius, int axisCount, float reach, ImU32 colour)
+{
+  for (int a = 0; a < axisCount; a++)
+  {
+    ImVec2 from = PointAt(centre, radius, a, axisCount, reach);
+    ImVec2 to = PointAt(centre, radius, (a + 1) % axisCount, axisCount, reach);
+    float length = sqrtf((to.x - from.x) * (to.x - from.x) + (to.y - from.y) * (to.y - from.y));
+    for (float at = 0; at < length; at += 8)
+    {
+      float end = at + 4 < length ? at + 4 : length;
+      drawList->AddLine(ImVec2(from.x + (to.x - from.x) * at / length, from.y + (to.y - from.y) * at / length),
+                        ImVec2(from.x + (to.x - from.x) * end / length, from.y + (to.y - from.y) * end / length), colour, 1.2f);
+    }
+  }
+}
+
+// A shape filled: a fan from the centre, so a star that is not convex fills right
+void FillShape(ImDrawList *drawList, ImVec2 centre, const std::vector<ImVec2> &points, ImU32 colour)
+{
+  for (size_t i = 0; i < points.size(); i++)
+    drawList->AddTriangleFilled(centre, points[i], points[(i + 1) % points.size()], colour);
+}
+
+// The star in a box of width x STAR_BOX at origin
+void DrawStar(const HeroStatsStar &star, ImVec2 origin, float width, const std::vector<HeroStatsColumn> &columns)
+{
+  ImDrawList *drawList = ImGui::GetWindowDrawList();
+  int axisCount = (int)star.axes.size();
+  if (axisCount < 3) return;
+  float fontSize = ImGui::GetFontSize();
+  float radius = std::fmin(width * 0.28f, STAR_BOX * 0.5f - fontSize * 3);
+  // The names at the sides stay inside the card: a narrow card draws a smaller star
+  for (int a = 0; a < axisCount; a++)
+  {
+    float slant = fabsf(cosf(-PI / 2 + 2 * PI * a / axisCount));
+    if (slant < 0.05f) continue;  // a name above or below the star
+    float room = width / 2 - CARD_PADDING - ImGui::CalcTextSize(star.axes[a].c_str()).x;
+    radius = std::fmin(radius, room / slant - fontSize * 1.2f);
+  }
+  radius = std::fmax(radius, fontSize * 3);
+  ImVec2 centre(origin.x + width / 2, origin.y + STAR_BOX / 2);
+  for (size_t r = 0; r < star.rings.size(); r++)
+    Polygon(drawList, centre, radius, axisCount, Reach(star, star.rings[r].first), Packed(GRID_RGB), 1);
+  Polygon(drawList, centre, radius, axisCount, 1, Packed(GRID_RGB), 1);
+  if (star.evenRing > 0) DashedPolygon(drawList, centre, radius, axisCount, Reach(star, star.evenRing), Packed(EVEN_RGB));
+  for (int a = 0; a < axisCount; a++)
+    drawList->AddLine(centre, PointAt(centre, radius, a, axisCount, 1), Packed(GRID_RGB));
+  // The rings' labels up the first spoke, the edge's at its end
+  for (size_t r = 0; r < star.rings.size(); r++)
+  {
+    if (star.rings[r].second.empty()) continue;
+    ImVec2 at = PointAt(centre, radius, 0, axisCount, Reach(star, star.rings[r].first));
+    drawList->AddText(ImVec2(at.x + 4, at.y), Packed(DIM_RGB), TranslateLanguage(star.rings[r].second.c_str()));
+  }
+  if (!star.edgeLabel.empty())
+  {
+    ImVec2 at = PointAt(centre, radius, 0, axisCount, 1);
+    drawList->AddText(ImVec2(at.x + 4, at.y), Packed(DIM_RGB), TranslateLanguage(star.edgeLabel.c_str()));
+  }
+  int bright = 0;
+  for (size_t s = 0; s < star.shapes.size(); s++) bright += star.shapes[s].faint ? 0 : 1;
+  for (size_t s = 0; s < star.shapes.size(); s++)
+  {
+    const HeroStatsStarShape &shape = star.shapes[s];
+    ImU32 rgb = ShapeRgb(columns, shape.who);
+    std::vector<ImVec2> points;
+    for (int a = 0; a < axisCount && a < (int)shape.values.size(); a++)
+      points.push_back(PointAt(centre, radius, a, axisCount, Reach(star, shape.values[a])));
+    if ((int)points.size() != axisCount) continue;
+    FillShape(drawList, centre, points, Packed(rgb, shape.faint ? 0.06f : bright == 1 ? 0.22f : 0.10f));
+    drawList->AddPolyline(points.data(), axisCount, Packed(rgb, shape.faint ? 0.45f : 1.0f), ImDrawFlags_Closed, shape.faint ? 1.0f : 2.0f);
+    if (shape.faint) continue;
+    for (int a = 0; a < axisCount; a++) drawList->AddCircleFilled(points[a], 3, Packed(rgb));
+  }
+  // The axes' names, and each one's value when one shape is bright
+  const HeroStatsStarShape *single = NULL;
+  for (size_t s = 0; s < star.shapes.size(); s++)
+    if (!star.shapes[s].faint && bright == 1) single = &star.shapes[s];
+  ImVec2 mouse = ImGui::GetMousePos();
+  int hoveredAxis = -1;
+  for (int a = 0; a < axisCount; a++)
+  {
+    ImVec2 at = PointAt(centre, radius, a, axisCount, 1.0f + (fontSize * 1.2f) / radius);
+    const char *label = TranslateLanguage(star.axes[a].c_str());
+    ImVec2 size = ImGui::CalcTextSize(label);
+    float dx = at.x - centre.x;
+    float x = fabsf(dx) < 8 ? at.x - size.x / 2 : dx > 0 ? at.x : at.x - size.x;
+    float y = at.y - size.y / 2;
+    bool twoLines = single != NULL && a < (int)single->texts.size();
+    if (fabsf(dx) < 8 && at.y < centre.y && twoLines) y -= size.y;
+    drawList->AddText(ImVec2(x, y), Packed(TEXT_RGB), label);
+    bool hasTip = a < (int)star.tips.size() && !star.tips[a].empty();
+    // Dotted under the name, as any label with a hovertext
+    if (hasTip) HeroStatsDraw_DottedUnderline(x, x + size.x, y + size.y);
+    float bottom = y + size.y;
+    float right = x + size.x;
+    if (twoLines)
+    {
+      const std::string text = LocalizedAxisDetail(TranslateLanguage(single->texts[a].c_str()));
+      ImVec2 textSize = ImGui::CalcTextSize(text.c_str());
+      float tx = fabsf(dx) < 8 ? at.x - textSize.x / 2 : dx > 0 ? at.x : at.x - textSize.x;
+      drawList->AddText(ImVec2(tx, bottom), Packed(WHITE_RGB), text.c_str());
+      bottom += textSize.y;
+    }
+    bool overLabel = mouse.x >= x - 2 && mouse.x <= right + 2 && mouse.y >= y - 2 && mouse.y <= bottom + 2;
+    if (overLabel && hasTip) hoveredAxis = a;
+  }
+  if (hoveredAxis >= 0 && ImGui::IsWindowHovered())
+  {
+    const std::string &tip = star.tips[hoveredAxis];
+    const auto details = tip.find("\n\n");
+    std::string description = tip.substr(0, details);
+    if (hoveredAxis < (int)star.helps.size())
+    {
+      const auto &help = star.helps[hoveredAxis];
+      if (description.compare(0, help.size(), help) == 0)
+      {
+        const std::string scope = description.substr(help.size());
+        description = std::string(TranslateLanguage(help.c_str())) + TranslateLanguage(scope.c_str());
+      }
+    }
+    if (details != std::string::npos)
+    {
+      description += "\n";
+      std::istringstream lines(tip.substr(details + 2));
+      std::string line;
+      while (std::getline(lines, line))
+      {
+        description += "\n";
+        const auto nameEnd = line.find("  ");
+        if (nameEnd == std::string::npos)
+        {
+          description += line;
+          continue;
+        }
+        const auto detailAt = line.find(" \xc2\xb7 ", nameEnd + 2);
+        const auto value = line.substr(nameEnd + 2, detailAt == std::string::npos ? detailAt : detailAt - nameEnd - 2);
+        description += std::string(TranslateLanguage(line.substr(0, nameEnd).c_str())) + "  " +
+                       LocalizedAxisDetail(TranslateLanguage(value.c_str()));
+        if (detailAt != std::string::npos) description += " \xc2\xb7 " + LocalizedAxisDetail(line.substr(detailAt + 4));
+      }
+    }
+    HeroStatsDraw_Tooltip(description);
+  }
+}
+
+void Legend(ImVec2 origin, float width, const HeroStatsStar &star, const std::vector<HeroStatsColumn> &columns)
+{
+  if (star.shapes.size() < 2) return;
+  ImDrawList *drawList = ImGui::GetWindowDrawList();
+  float fontSize = ImGui::GetFontSize();
+  float total = 0;
+  for (size_t s = 0; s < star.shapes.size(); s++)
+    total += fontSize * 1.2f + ImGui::CalcTextSize(NameOf(columns, star.shapes[s].who).c_str()).x + fontSize;
+  float x = origin.x + (width - total) / 2;
+  // In party order, not drawing order
+  for (size_t c = 0; c <= columns.size(); c++)
+    for (size_t s = 0; s < star.shapes.size(); s++)
+    {
+      HeroStatsChampion who = star.shapes[s].who;
+      bool match = c < columns.size() ? who == columns[c].id : who == HERO_STATS_PARTY;
+      if (!match) continue;
+      std::string name = NameOf(columns, who);
+      drawList->AddCircleFilled(ImVec2(x + fontSize * 0.4f, origin.y + fontSize * 0.55f), fontSize * 0.3f,
+                                Packed(ShapeRgb(columns, who), star.shapes[s].faint ? 0.45f : 1.0f));
+      x += fontSize * 1.2f;
+      drawList->AddText(ImVec2(x, origin.y), Packed(star.shapes[s].faint ? DIM_RGB : TEXT_RGB), name.c_str());
+      x += ImGui::CalcTextSize(name.c_str()).x + fontSize;
+    }
+}
+
+// A card's title and caption; returns where its body starts
+float CardHeading(ImVec2 origin, float width, const std::string &title, const std::string &caption)
+{
+  ImDrawList *drawList = ImGui::GetWindowDrawList();
+  ImFont *font = ImGui::GetFont();
+  float fontSize = ImGui::GetFontSize();
+  float y = origin.y + CARD_PADDING;
+  std::string heading = TranslateLanguage(title.c_str());
+  if (heading == title && title.size() > 11 && title.compare(0, 4, "How ") == 0 &&
+      title.compare(title.size()-7, 7, " played") == 0)
+  {
+    const std::string name = title.substr(4, title.size()-11);
+    char label[120];
+    snprintf(label, sizeof label, TranslateLanguage("%s: play style"), TranslateLanguage(name.c_str()));
+    if (strcmp(TranslateLanguage("%s: play style"), "%s: play style") != 0) heading = label;
+  }
+  drawList->AddText(ImVec2(origin.x + CARD_PADDING, y), Packed(WHITE_RGB), heading.c_str());
+  y += fontSize + 6;
+  float wrap = width - 2 * CARD_PADDING;
+  const char *text = TranslateLanguage(caption.c_str());
+  ImVec2 size = font->CalcTextSizeA(fontSize, FLT_MAX, wrap, text);
+  drawList->AddText(font, fontSize, ImVec2(origin.x + CARD_PADDING, y), Packed(DIM_RGB), text, NULL, wrap);
+  return y + size.y + 6 - origin.y;
+}
+
+float StarCardHeight(void)
+{
+  float fontSize = ImGui::GetFontSize();
+  return CARD_PADDING * 2 + fontSize * 4 + 12 + STAR_BOX + fontSize * 1.6f;
+}
+
+void StarCard(const HeroStatsStar &star, ImVec2 origin, float width, float height, const std::vector<HeroStatsColumn> &columns)
+{
+  ImDrawList *drawList = ImGui::GetWindowDrawList();
+  drawList->AddRectFilled(origin, ImVec2(origin.x + width, origin.y + height), Packed(PANEL_RGB), 6);
+  float body = CardHeading(origin, width, star.title, star.caption);
+  float top = std::fmax(body, ImGui::GetFontSize() * 4 + CARD_PADDING + 12);
+  DrawStar(star, ImVec2(origin.x, origin.y + top), width, columns);
+  Legend(ImVec2(origin.x, origin.y + top + STAR_BOX + 4), width, star, columns);
+}
+
+// Per level: a row per level, a column per completion axis, each cell shaded by its value
+void CompletionTable(const HeroStatsProfile &profile, HeroStatsDrawState *state)
+{
+  ImDrawList *drawList = ImGui::GetWindowDrawList();
+  float fontSize = ImGui::GetFontSize();
+  static const char *const AXES[HERO_COMPLETION_AXIS_COUNT] = {"Explored", "Items", "Monsters", "Doors", "Switches"};
+  ImGui::SetCursorPos(ImVec2(GUTTER, ImGui::GetCursorPosY() + 8));
+  ImGui::TextColored(Colour(WHITE_RGB), "%s", TranslateLanguage("Completion, level by level"));
+  ImGui::SetCursorPosX(GUTTER);
+  ImGui::TextColored(Colour(DIM_RGB), "%s", TranslateLanguage("Each cell: what the party found on that level, of all the level holds. Under half in orange. Click a level to pick it."));
+  ImGui::Dummy(ImVec2(0, 4));
+  ImVec2 origin = ImGui::GetCursorScreenPos();
+  origin.x = ImGui::GetWindowPos().x + GUTTER;
+  float first = ImGui::CalcTextSize(TranslateLanguage("Whole run")).x + 24;
+  float cell = ImGui::CalcTextSize("Monsters").x + 28;
+  float row = fontSize + 10;
+  ImVec2 mouse = ImGui::GetMousePos();
+  for (int axis = 0; axis < HERO_COMPLETION_AXIS_COUNT; axis++)
+  {
+    ImVec2 size = ImGui::CalcTextSize(AXES[axis]);
+    ImVec2 at(origin.x + first + cell * (axis + 1) - size.x - 10, origin.y);
+    drawList->AddText(at, Packed(DIM_RGB), AXES[axis]);
+    // Dotted under the name, as any label with a hovertext
+    HeroStatsDraw_DottedUnderline(at.x, at.x + size.x, at.y + size.y);
+    if (ImGui::IsWindowHovered() && mouse.x >= at.x && mouse.x <= at.x + size.x && mouse.y >= at.y && mouse.y <= at.y + size.y + 2)
+      HeroStatsDraw_Tooltip(HERO_STATS_COMPLETION_HELPS[axis]);
+  }
+  for (size_t r = 0; r < profile.perLevel.size(); r++)
+  {
+    const HeroStatsCompletionRow &line = profile.perLevel[r];
+    bool wholeRun = line.level == HERO_STATS_WHOLE_RUN;
+    float y = origin.y + row * (r + 1) + (wholeRun ? 4 : 0);
+    if (wholeRun)
+    {
+      drawList->AddRectFilled(ImVec2(origin.x, y), ImVec2(origin.x + first + cell * HERO_COMPLETION_AXIS_COUNT, y + row), Packed(PANEL_RGB));
+      drawList->AddLine(ImVec2(origin.x, y), ImVec2(origin.x + first + cell * HERO_COMPLETION_AXIS_COUNT, y), Packed(LINE_RGB));
+    }
+    std::string label = wholeRun ? TranslateLanguage("Whole run") :
+                                  std::string(TranslateLanguage("Level")) + " " + std::to_string(line.level);
+    ImGui::SetCursorScreenPos(ImVec2(origin.x, y));
+    ImGui::PushID((int)r);
+    if (ImGui::InvisibleButton("##level", ImVec2(first, row)))
+    {
+      state->perLevel = false;
+      state->level = line.level;
+    }
+    bool hovered = ImGui::IsItemHovered();
+    ImGui::PopID();
+    drawList->AddText(ImVec2(origin.x + 6, y + 5), Packed(hovered || wholeRun ? WHITE_RGB : TEXT_RGB), label.c_str());
+    for (int axis = 0; axis < HERO_COMPLETION_AXIS_COUNT; axis++)
+    {
+      double value = line.values[axis];
+      float x = origin.x + first + cell * axis;
+      std::string text = "-";
+      bool low = false;
+      if (value >= 0)
+      {
+        // From the track's colour to the party's blue
+        float t = (float)value;
+        ImVec4 from = Colour(TRACK_RGB), to = Colour(0x3f63a8);
+        ImVec4 shade(from.x + (to.x - from.x) * t, from.y + (to.y - from.y) * t, from.z + (to.z - from.z) * t, 1);
+        if (!wholeRun) drawList->AddRectFilled(ImVec2(x + 2, y + 1), ImVec2(x + cell - 2, y + row - 1), ImGui::GetColorU32(shade), 2);
+        low = value < 0.5;
+        text = std::to_string((int)floor(value * 100 + 0.5)) + "%";
+      }
+      ImVec2 size = ImGui::CalcTextSize(text.c_str());
+      drawList->AddText(ImVec2(x + cell - size.x - 10, y + 5), Packed(low ? LOW_RGB : WHITE_RGB), text.c_str());
+    }
+  }
+  ImGui::SetCursorScreenPos(origin);
+  ImGui::Dummy(ImVec2(first + cell * HERO_COMPLETION_AXIS_COUNT, row * (profile.perLevel.size() + 1) + 12));
+}
+
+}  // namespace
+
+void HeroStatsProfileDraw_Page(HeroStatsDrawState *state, const HeroStats &stats, const std::vector<HeroStatsColumn> &columns)
+{
+  // The profile scans the whole store several times: made again twice a second at most
+  static HeroStatsProfile profile;
+  static double madeAt = -1;
+  static std::string madeFor;
+  int level = state->perLevel ? HERO_STATS_WHOLE_RUN : state->level;
+  std::string key = std::to_string(state->who) + "|" + std::to_string(level);
+  double now = ImGui::GetTime();
+  if (madeFor != key || madeAt < 0 || now - madeAt > 0.5)
+  {
+    profile = HeroStatsProfile_Make(stats, state->who, level);
+    madeAt = now;
+    madeFor = key;
+  }
+  if (state->perLevel)
+  {
+    CompletionTable(profile, state);
+    return;
+  }
+  // Inside the page's own window: the scroll bar, when there is one, is not ours to draw on
+  float available = ImGui::GetContentRegionMax().x - 2 * GUTTER;
+  int across = (int)((available + CARD_GAP) / (NARROWEST_CARD + CARD_GAP));
+  across = across < 1 ? 1 : across > 3 ? 3 : across;
+  float width = (available - CARD_GAP * (across - 1)) / across;
+  ImGui::SetCursorPos(ImVec2(GUTTER, ImGui::GetCursorPosY() + 10));
+  ImVec2 origin = ImGui::GetCursorScreenPos();
+  // The cards in their order; Roles only with two champions or more
+  std::vector<const HeroStatsStar *> stars;
+  stars.push_back(&profile.completion);
+  stars.push_back(&profile.played);
+  stars.push_back(&profile.trained);
+  stars.push_back(&profile.mana);
+  if (profile.showRoles) stars.push_back(&profile.roles);
+  float y = origin.y;
+  for (size_t first = 0; first < stars.size(); first += across)
+  {
+    float rowHeight = StarCardHeight();
+    for (size_t c = first; c < first + across && c < stars.size(); c++)
+      StarCard(*stars[c], ImVec2(origin.x + (width + CARD_GAP) * (c - first), y), width, rowHeight, columns);
+    y += rowHeight + CARD_GAP;
+  }
+  ImGui::SetCursorScreenPos(origin);
+  ImGui::Dummy(ImVec2(available, y - origin.y));
+}
